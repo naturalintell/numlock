@@ -106,7 +106,8 @@ export function reports(box, list, start = 0) {
     let i = 0, first;
     if (by === 'numlock') {
       for (const n of o.numbers) {
-        const from = n.start > i && '$€£¥'.includes(o.text[n.start - 1]) ? n.start - 1 : n.start;
+        let from = n.start > i && '$€£¥'.includes(o.text[n.start - 1]) ? n.start - 1 : n.start;
+        if (from - 1 > i && '-−'.includes(o.text[from - 1]) && /[\s(]/.test(o.text[from - 2])) from--; // a minus stays with its number
         const b = el('button', `n ${n.kind}`, o.text.slice(from, n.end)); b.type = 'button'; b.onclick = () => open(n, b);
         put(i, from); kids.push(b); i = n.end;
         if (n.kind === 'calc' && n.text.endsWith('%')) first ??= [n, b];
