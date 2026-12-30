@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: If you use Numlock in your work, please cite it.
+title: "Numlock: AI that can't make up numbers"
+abstract: >-
+  An open-source add-on for language models. While the model writes, every number must be copied from a source or
+  calculated from one. Each answer comes with a receipt that a separate program can check.
+type: software
+authors:
+  - name: Natural Intelligence
+    website: https://natural.inc/
+version: 0.1.0
+license: MIT
+url: https://natural.inc/numlock/
+repository-code: https://github.com/naturalintell/numlock
+keywords: [LLM hallucination, constrained decoding, provenance, verifiable AI, grounding, financial question answering]

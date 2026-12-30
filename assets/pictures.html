@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>The pictures in the README, and the share card</title>
+<!-- node assets/make.mjs photographs each section. The numbers are from results/ and demo/data.json. -->
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&display=block" rel="stylesheet">
+<style>
+:root { --key:#ffd21f; --edge:#d79f00; --pale:#fff1b3; --ink:#14151a; --soft:#5b5e68; --line:#dddee2; --tint:#f6f6f3; --bad:#c3271a; --badpale:#fde4e0; --dark:#17181d; --mono:"Geist Mono",monospace; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#fff; color:var(--ink); font:400 22px/1.45 Geist,sans-serif; }
+section { position:relative; overflow:hidden; background:var(--tint); }
+.n { padding:1px 6px; border-radius:6px; background:var(--pale); font-variant-numeric:tabular-nums; }
+.n.calc { background:var(--key); box-shadow:inset 0 -3px 0 var(--edge); font-weight:600; }
+.bad { padding:1px 6px; border-radius:6px; background:var(--badpale); color:var(--bad); font-weight:600; box-shadow:inset 0 -3px 0 var(--bad); }
+.cap { font-size:18px; font-weight:500; color:var(--soft); }
+.key { flex:none; position:relative; width:92px; height:82px; padding:11px 13px; border-radius:13px; background:#dcdcd6; box-shadow:inset 0 -8px 0 #bdbdb5; font-size:17px; font-weight:650; line-height:1.1; letter-spacing:-.02em; }
+.key::after { content:""; position:absolute; right:12px; bottom:17px; width:9px; height:9px; border-radius:50%; background:#9d9d95; }
+.key.on { background:var(--key); box-shadow:inset 0 -8px 0 var(--edge); }
+.key.on::after { background:#12913f; box-shadow:0 0 0 3px rgb(18 145 63/.25); }
+
+/* the moving picture */
+#hero { width:1280px; height:656px; padding:40px 44px; }
+#hero .src { display:grid; grid-template-columns:auto 1fr 1fr; align-items:center; gap:16px; margin-bottom:24px; }
+#hero .src span { display:flex; justify-content:space-between; padding:13px 20px; border-radius:12px; background:#fff; border:1px solid var(--line); }
+#hero .src b { font-weight:650; }
+#hero .src .cap { padding-right:8px; font-size:20px; color:var(--ink); font-weight:600; }
+#hero .src .lit { background:var(--key); border-color:var(--edge); }
+#hero .two { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+#hero .pane { display:flex; flex-direction:column; height:484px; border-radius:20px; background:#fff; border:1px solid var(--line); overflow:hidden; }
+#hero .top { display:flex; align-items:center; gap:20px; padding:22px 28px 0; font-size:28px; font-weight:650; letter-spacing:-.03em; }
+#hero .wrote { flex:1; padding:22px 28px; font-size:27px; line-height:1.52; letter-spacing:-.012em; }
+#hero .wrote .n, #hero .wrote .bad { white-space:nowrap; padding:1px 4px; margin:0 -2px; }
+#hero .wrote i { display:inline-block; width:3px; height:1.05em; margin-left:3px; vertical-align:-.18em; background:var(--ink); }
+#hero .foot { height:120px; padding:18px 28px; background:#f0f0ec; display:flex; align-items:center; gap:22px; }
+#hero .foot strong { font-size:46px; line-height:1; letter-spacing:-.045em; }
+#hero .foot span { font-size:20px; line-height:1.35; color:#3e4049; }
+#hero .foot.no { background:var(--badpale); } #hero .foot.no strong { color:var(--bad); }
+#hero .foot.yes { background:var(--key); } #hero .foot.yes span { color:var(--ink); font-weight:500; }
+
+/* one picture for each feature */
+.f { width:720px; height:470px; padding:40px 44px; display:flex; flex-direction:column; justify-content:center; border-radius:0; }
+.f.dark { background:var(--dark); color:#fff; }
+#f-keys { display:grid; grid-template-columns:1.1fr 1fr; gap:36px; align-items:center; }
+#f-keys p { margin-bottom:10px; color:#a5a8b2; font-size:19px; }
+#f-keys li { list-style:none; display:flex; justify-content:space-between; padding:10px 12px; border-bottom:1px solid #34363f; font-size:20px; font-variant-numeric:tabular-nums; }
+#f-keys li b { font-weight:600; } #f-keys li.can { background:var(--key); color:var(--ink); border-radius:8px; border-color:transparent; }
+.screen { padding:16px 20px; border-radius:14px; background:#26282f; font:500 42px/1.1 var(--mono); letter-spacing:-.04em; }
+.screen i { display:inline-block; width:4px; height:.95em; margin-left:4px; vertical-align:-.12em; background:var(--key); }
+.keys { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:14px; }
+.keys b { height:60px; padding-top:11px; border-radius:12px; background:#26282f; box-shadow:inset 0 -6px 0 #1d1e24; color:#6f727d; text-align:center; font:500 25px/1.4 var(--mono); }
+.keys b.live { background:var(--key); box-shadow:inset 0 -6px 0 var(--edge); color:var(--ink); font-weight:600; }
+.step { display:grid; grid-template-columns:172px 1fr; gap:18px; align-items:center; padding:19px 0; border-top:1px solid #d4d5cf; }
+.step:first-child { border:0; }
+.step .cap { font-size:20px; line-height:1.3; }
+.step code { font:500 25px/1.35 var(--mono); letter-spacing:-.04em; }
+.step strong { font-size:68px; line-height:1; letter-spacing:-.05em; }
+.step p { font-size:25px; }
+.slip { align-self:center; width:520px; padding:30px 34px 40px; background:#fff; font-family:var(--mono); font-size:19px; box-shadow:0 16px 40px -18px rgb(20 21 26/.35); clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),96% 100%,92% calc(100% - 10px),88% 100%,84% calc(100% - 10px),80% 100%,76% calc(100% - 10px),72% 100%,68% calc(100% - 10px),64% 100%,60% calc(100% - 10px),56% 100%,52% calc(100% - 10px),48% 100%,44% calc(100% - 10px),40% 100%,36% calc(100% - 10px),32% 100%,28% calc(100% - 10px),24% 100%,20% calc(100% - 10px),16% 100%,12% calc(100% - 10px),8% 100%,4% calc(100% - 10px),0 100%); }
+.slip strong { display:block; font-size:52px; line-height:1; letter-spacing:-.05em; }
+.slip p { margin:12px 0 18px; }
+.slip div { display:flex; justify-content:space-between; padding:11px 0; border-top:2px dashed #b9bbc2; }
+.slip div b { font-weight:600; }
+.slip .ok { margin:14px 0 0; font-weight:600; color:#0d7a34; }
+.ask { margin-bottom:26px; font-size:27px; line-height:1.35; font-weight:600; letter-spacing:-.02em; }
+.ans { display:grid; grid-template-columns:176px 1fr; align-items:baseline; gap:18px; padding:18px 0; border-top:1px solid #d4d5cf; }
+.ans .cap { font-size:20px; } .ans > :last-child > * { font-size:34px; font-weight:650; letter-spacing:-.03em; }
+.ans small { display:block; margin-top:8px; font-size:19px !important; font-weight:400 !important; letter-spacing:0 !important; color:var(--soft); }
+.ans code { font:600 29px/1.3 var(--mono); }
+.no-box { padding:22px 28px; border-radius:14px; background:#3a1713; color:#ffd9d3; margin-top:26px; }
+.no-box b { display:block; font-size:38px; letter-spacing:-.04em; color:#fff; line-height:1.2; }
+.sum { display:flex; align-items:center; justify-content:space-between; gap:16px; font-size:27px; font-weight:650; letter-spacing:-.02em; }
+.sum div { flex:1; padding:16px 20px; border-radius:12px; background:#26282f; } .sum small { display:block; font-size:18px; font-weight:400; letter-spacing:0; color:#a5a8b2; }
+.bars h3 { margin:0 0 10px; font-size:22px; font-weight:600; letter-spacing:-.015em; }
+.bars h3 + div ~ h3 { margin-top:26px; }
+.bars div { display:grid; grid-template-columns:160px 1fr; gap:14px; align-items:center; margin-bottom:8px; font-size:20px; }
+.bars span { display:flex; align-items:center; gap:12px; font-weight:600; font-variant-numeric:tabular-nums; }
+.bars i { height:32px; border-radius:6px; background:#c6c7c0; } .bars .us i { background:var(--key); box-shadow:inset 0 -4px 0 var(--edge); } .bars .us { font-weight:650; }
+
+/* the share card, also GitHub's social preview */
+#share { width:1200px; height:630px; padding:58px 64px; }
+#share .logo { display:flex; align-items:center; gap:16px; font-size:38px; font-weight:700; letter-spacing:-.04em; }
+#share .logo img { width:60px; }
+#share h1 { margin-top:36px; font-size:88px; line-height:.98; letter-spacing:-.052em; font-weight:650; }
+#share .pair { display:grid; grid-template-columns:1fr 1fr; gap:22px; position:absolute; left:64px; right:64px; bottom:56px; }
+#share .pair div { padding:22px 26px; border-radius:16px; background:var(--badpale); font-size:22px; line-height:1.35; }
+#share .pair strong { display:block; margin:4px 0; font-size:58px; line-height:1.05; letter-spacing:-.05em; color:var(--bad); }
+#share .pair .yes { background:var(--key); } #share .pair .yes strong { color:var(--ink); }
+#touch { width:180px; height:180px; background:var(--key); } #touch img { width:204px; margin:-11px 0 0 -12px; }
+#favicon { width:96px; height:96px; background:none; } #favicon img { width:96px; display:block; }
+</style>
+
+<section id="hero">
+  <div class="src"><p class="cap">Source: annual report</p><span id="s25">Cash flow, 2025<b>$81.1 million</b></span><span id="s24">Cash flow, 2024<b>$65.9 million</b></span></div>
+  <div class="two">
+    <div class="pane"><div class="top"><div class="key">Num<br>Lock</div>The AI alone</div><p class="wrote" id="w-off"></p><div class="foot" id="off"></div></div>
+    <div class="pane"><div class="top"><div class="key on">Num<br>Lock</div>The same AI, with Numlock</div><p class="wrote" id="w-on"></p><div class="foot" id="on"></div></div>
+  </div>
+</section>
+
+<section class="f dark" id="f-keys">
+  <div><p>The source prints</p><ul id="prints"></ul></div>
+  <div><div class="screen">8<i></i></div><div class="keys" id="keys"></div></div>
+</section>
+
+<section class="f" id="f-calc">
+  <div class="step"><p class="cap">The AI picks the calculation</p><code>(81.1 − 65.9) ÷ 65.9</code></div>
+  <div class="step"><p class="cap">Numlock does the arithmetic</p><strong>23.1%</strong></div>
+  <div class="step"><p class="cap">The reader sees</p><p>“… or a <span class="n calc">23.1%</span> increase.”</p></div>
+</section>
+
+<section class="f" id="f-receipt">
+  <div class="slip"><strong>23.1%</strong><p>($81.1M − $65.9M) ÷ $65.9M</p><div><span>Cash flow, 2025</span><b>$81.1M</b></div><div><span>Cash flow, 2024</span><b>$65.9M</b></div><p class="ok">✓ Checked by a separate program</p></div>
+</section>
+
+<section class="f" id="f-gap">
+  <p class="ask">What was the percent increase in the Dow Jones U.S. Technology Index from 2011 to 2012?</p>
+  <div class="ans"><p class="cap">The AI alone</p><p><span class="bad">9.95%</span><small>No source. The right answer was 9.42%.</small></p></div>
+  <div class="ans"><p class="cap">With Numlock</p><p><code>[not in sources]</code></p></div>
+</section>
+
+<section class="f dark" id="f-units">
+  <div class="sum"><div>$469 million<small>Revenue</small></div>+<div>$0.96 per share<small>Earnings per share</small></div></div>
+  <div class="no-box"><b>Refused</b>Numlock cannot add dollars and dollars per share.</div>
+</section>
+
+<section class="f bars" id="f-speed"></section>
+
+<section id="share">
+  <div class="logo"><img src="mark.svg" alt="">Numlock</div>
+  <h1>AI that can’t<br>make up numbers.</h1>
+  <div class="pair"><div>The AI alone wrote<strong>22.3%</strong>No source has it. It was made up.</div><div class="yes">With Numlock it wrote<strong>23.1%</strong>($81.1M − $65.9M) ÷ $65.9M</div></div>
+</section>
+<section id="touch"><img src="mark.svg" alt=""></section>
+<section id="favicon"><img src="mark.svg" alt=""></section>
+
+<script type="module">
+const $ = (s) => document.querySelector(s);
+const data = await (await fetch('../demo/data.json')).json();
+const report = await (await fetch('../results/report.json')).json();
+
+// Which keys light up after an 8, in this source
+const forms = Object.keys(data.pad.typed), live = new Set(forms.filter((f) => f.startsWith('8')).map((f) => f[1]));
+$('#keys').innerHTML = [...'789456123', '.', '0'].map((c) => `<b class="${live.has(c) ? 'live' : ''}">${c}</b>`).join('');
+$('#prints').innerHTML = ['revenue_2025', 'revenue_2024', 'operating_cash_flow_2025', 'operating_cash_flow_2024'].map((id) => {
+  const f = data.pad.facts.find((x) => x.id === id), n = f.shown.match(/[\d.]+/)[0];
+  return `<li class="${n.startsWith('8') ? 'can' : ''}"><span>${id.startsWith('rev') ? 'Revenue' : 'Cash flow'}, ${id.slice(-4)}</span><b>$${n}M</b></li>`;
+}).join('');
+
+// Time, from the results
+const bars = (title, by, key) => { const most = Math.max(...Object.values(by).map((x) => x[key])); return `<h3>${title}</h3>` + [['plain', 'The AI alone'], ['tool', 'With a calculator'], ['ledger', 'With Numlock']].map(([k, name]) => `<div class="${k === 'ledger' ? 'us' : ''}">${name}<span><i style="width:${360 * by[k][key] / most}px"></i>${by[k][key].toFixed(2)} s</span></div>`).join(''); };
+const pick = (o) => ({ plain: o.plain, tool: o.tool, ledger: o.ledger });
+$('#f-speed').innerHTML = bars('Time to answer a question', pick(report.qa), 'mean_s') + bars('Time to write a summary', pick(report.summaries), 'mean_s');
+
+// The moving picture. Both sentences are what the model wrote, word for word: results/summaries, report 0001104659-26-027174
+const off = ['Cash', ' flow', ' from', ' operations', ' grew', ' to', ' <span class="n">$81.1 million</span>', ' in', ' FY2025', ' from', ' <span class="n">$65.9 million</span>', ' in', ' FY2024,', ' an', ' increase', ' of', ' <span class="bad">22.3%</span>.'];
+const on = ['Cash', ' flow', ' from', ' operations', ' increased', ' to', ' <span class="n">$81.1 million</span>', ' in', ' FY2025', ' from', ' <span class="n">$65.9 million</span>', ' in', ' FY2024,', ' a', ' growth', ' of', ' <span class="n">$15.2 million</span>,', ' or', ' a', ' <span class="n calc">23.1%</span>', ' increase.'];
+window.frames_ = on.length + 1;
+window.frame = (k) => {
+  const put = (id, words) => { const done = k >= words.length; $(id).innerHTML = words.slice(0, k).join('').replaceAll('class="n"', id === '#w-on' ? 'class="n"' : 'class=""') + (done ? '' : '<i></i>'); return done; };
+  const a = put('#w-off', off), b = k >= 20; put('#w-on', on);
+  $('#off').className = `foot${a ? ' no' : ''}`; $('#off').innerHTML = a ? '<strong>22.3%</strong><span>No source has this number.<br>The AI made it up.</span>' : '';
+  $('#on').className = `foot${b ? ' yes' : ''}`; $('#on').innerHTML = b ? '<strong>23.1%</strong><span>Calculated from the source:<br>($81.1M − $65.9M) ÷ $65.9M</span>' : '';
+  $('#s25').className = k === 7 || k === 17 || b ? 'lit' : ''; $('#s24').className = k === 11 || k === 17 || b ? 'lit' : '';
+};
+window.frame(window.frames_);
+document.body.dataset.ready = 'yes';
+</script>

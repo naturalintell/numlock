@@ -1,0 +1,19 @@
+name: A wrong number
+description: Numlock let a bad number through, or blocked a good one
+labels: [number]
+body:
+  - type: textarea
+    id: source
+    attributes: { label: The source, description: The smallest table or text that shows the problem }
+    validations: { required: true }
+  - type: textarea
+    id: wrote
+    attributes: { label: What it wrote, description: The answer and, if you have it, the receipt, render: json }
+    validations: { required: true }
+  - type: input
+    id: expected
+    attributes: { label: What you expected }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Engine and model, placeholder: "MLX, Qwen3-4B 4-bit, numlock 0.1.0" }

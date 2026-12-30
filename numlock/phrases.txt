@@ -1,0 +1,260 @@
+Net income rose to $# in FY~ from $# in FY~, an increase of @, or @ growth.
+Cash flow from operations declined slightly to $# in FY~ from $# in FY~, a decrease of @, or @ year-over-year.
+Total assets grew to $# in FY~ from $# in FY~, an increase of @, or @ growth, while stockholders' equity decreased to $# from $#, a drop of @, or @ decline.
+Gross profit declined from $# to $#, resulting in a gross margin of @ in FY~, down from @ in FY~.
+Operating income turned negative in both years, with a loss of -$# in FY~, compared to -$# in FY~, indicating a worsening operating margin of @ loss in FY~, up from @ loss in FY~.
+Net income declined from -$# to -$#, a deterioration of @, or a net loss increase of @ year-over-year.
+Cash flow from operations remained negative at -$# in FY~, compared to -$# in FY~, reflecting a worsening operating cash flow of @.
+Total assets decreased from $# to $#, a reduction of @, while stockholders' equity dropped from $# to $#, a decline of @, indicating significant equity erosion.
+Operating margin improved significantly, rising from a loss of @ in FY~ to a profit of @ in FY~.
+Net income turned positive, increasing from -$# to $#, a change of @, or a growth rate of @ (a @ increase in absolute value).
+Cash flow from operations rose to $# in FY~ from $# in FY~, reflecting a growth of @, or a @ increase.
+Total assets declined from $# to $#, a reduction of @, or a decrease of @ year-over-year, while stockholders' equity fell from $# to $#, a drop of @, or a @ decline.
+Operating margin improved to @ in FY~ from @ in FY~, reflecting better cost control and scale efficiencies.
+Net income rose to $# in FY~ from $# in FY~, a year-over-year increase of @, or a growth rate of @ and a net profit margin of @ in FY~.
+Cash flow from operations declined to $# in FY~ from $# in FY~, a decrease of @, indicating a shift in working capital or capital spending.
+Gross profit declined from $# in FY~ to $# in FY~, representing a gross margin of @ compared to @ in the prior year.
+Operating income turned negative, dropping from $# in FY~ to -$# in FY~, resulting in an operating margin of @ (negative) versus a positive @ in FY~.
+Net income fell sharply from $# to -$#, a change of @, or a decline of @ year-over-year.
+Cash flow from operations remained positive at $# in FY~, up from $# in FY~, indicating operational liquidity despite net losses.
+Total assets decreased from $# to $#, a reduction of @, or @ year-over-year, while stockholders' equity declined from $# to $#, a drop of @, or @ in the same period.
+Gross profit declined from $# to $#, representing a gross margin of @ in FY~ compared to @ in FY~.
+Operating income dropped from $# to $#, resulting in an operating margin of @ in FY~ versus @ in FY~.
+Net income deteriorated from -$# to -$#, indicating a reduction in loss by @, or a loss reduction of @ year-over-year.
+Cash flow from operations improved to $# in FY~ from $# in FY~, a decrease of @, or a decline of @—though still positive.
+Total assets increased to $# in FY~ from $# in FY~, a growth of @, or a @ increase, while stockholders' equity fell from $# to $#, a decline of @, or @—indicating a shrinking equity base.
+Operating income was -$# in FY~, compared to -$# in FY~, indicating an improvement of @, or a margin improvement of @ (as a percentage of revenue).
+Net income declined from -$# to -$#, a reduction of @, or a growth rate of @ year-over-year.
+Total assets grew to $# in FY~ from $# in FY~, and stockholders' equity rose to $#, up from $#, indicating a net increase of @.
+The operating margin improved from @ in FY~ to @ in FY~, reflecting stronger cost control.
+- @ in ~, so a @ improvement in operating margin — correction: operating margin is (loss / revenue), so ~: (# / #) = @ loss, ~: (# / #) = 
+Gross profit rose from $# to $#, indicating a gross margin of @ in FY~, up from @ in FY~.
+Net income declined to -$# in FY~ from -$# in FY~, a drop of @ year-over-year.
+Revenue was $# in FY~, with a reported value of $#, indicating a discrepancy of @.
+The revenue change, based on the higher value, reflects a growth rate of @ year-over-year.
+Operating margin in FY~ was calculated as $# operating income divided by $# revenue, yielding a margin of @ (based on the first revenue figure).
+The second operating income figure of -$# implies a negative operating margin of @ (absolute value), indicating a loss.
+Net income was $#, representing a net profit margin of @ in the first reporting, while the second figure of -$# results in a net loss margin of @ (absolute).
+Cash flow from operations was $#, showing a positive operating cash flow, while the second figure of $# suggests a significant decline, indicating a change of @.
+Total assets stood at $#, increasing to $#, a growth of @, or a @ increase.
+Stockholders' equity was $#, declining to $#, a drop of @, or a @ decrease.
+The operating margin improved to @ in FY~ from @ in FY~.
+Operating cash flow decreased slightly to $# in FY~ from $# in FY~, a decline of @, or @ year-over-year.
+Net income rose to $# in FY~ from $# in FY~, a year-over-year increase of @, or a growth rate of @ .
+Cash flow from operations reached $# in FY~, up from $# in FY~, reflecting a year-over-year increase of @, or a growth rate of @ .
+The company reported a negative stockholders' equity of -$# in FY~, compared to -$# in FY~, indicating a worsening capital structure, with a decline of @ in equity.
+Total assets grew to $# in FY~, up from $# in FY~, a growth of @, or a @, or a 
+Operating margin declined slightly from @ in FY~ to @ in FY~.
+Cash flow from operations rose to $# in FY~ from $# in FY~, an increase of @, or @ growth.
+Total assets grew from $# to $#, a change of @, or @ increase.
+Stockholders' equity rose from $# to $#, a growth of @, or @ year-over-year.
+Operating income improved significantly, turning from a loss of $# in FY~ to $# in FY~, reflecting an operating margin of @ in FY~, up from a negative margin in FY~.
+Net income turned positive, rising from a loss of $# in FY~ to $# in FY~, a change of @, or a growth rate of @ (absolute improvement).
+Stockholders' equity rose to $# in FY~ from $# in FY~, an increase of @, or a @ growth, indicating stronger capital structure.
+Revenue for FY~ was $#, a decrease of @ from FY~'s $#, representing a decline of @ year-over-year.
+Operating income rose to $# in FY~ from $# in FY~, reflecting an operating margin of @ compared to @ in the prior year.
+Net income improved significantly, turning from a loss of -$# in FY~ to $# in FY~, a growth of @ (a @ improvement).
+Cash flow from operations increased to $# in FY~ from $# in FY~, a growth rate of @ year-over-year.
+Total assets remained stable at $# in FY~, up from $# in FY~, indicating minimal change in asset base.
+Stockholders' equity rose to $# in FY~ from $# in FY~, an increase of @ and a growth of @ average equity.
+Operating margin improved significantly, rising from @ in FY~ to @ in FY~.
+Net income grew from $# to $#, an increase of @, or a growth rate of @.
+Cash flow from operating activities rose to $# in FY~ from $# in FY~, an increase of @, or a @ growth.
+Total assets increased to $# in FY~ from $# in FY~, reflecting a growth of @, or a @ increase.
+Stockholders' equity rose from $# to $#, an increase of @, or a @ growth.
+Operating cash flow rose to $# in FY~ from $# in FY~, an increase of @ and a @ improvement.
+Total assets decreased from $# to $#, a reduction of @, or @ year-over-year.
+Stockholders' equity declined from $# to $#, an increase of @, or @ growth.
+The revenue growth rate was @ decline.
+Operating margin in FY~ was @ compared to @ in FY~.
+Net income was -$# in FY~, an improvement from -$# in FY~, representing a @ reduction in loss.
+Cash flow from operations was $# in FY~, down from $# in FY~, a decline of @.
+Total assets decreased to $# in FY~ from $# in FY~, a reduction of @, while stockholders' equity fell to $# from $#, a decline of @.
+Cash flow from operations reached $# in FY~, up from $# in FY~, reflecting a growth of @, or @ year-over-year.
+Total assets grew to $# in FY~, up from $# in FY~, and stockholders' equity increased to $#, up from $#, indicating stronger equity positioning.
+Operating income fell from $# to $#, representing an operating margin of @ in FY~, down from @ in FY~.
+Net income turned from $# to -$#, a loss that reflects a net loss margin of @ in FY~, compared to a @ profit margin in FY~.
+Cash flow from operations improved to $# in FY~, up from $# in FY~, indicating a positive operating cash flow of @ growth.
+Total assets decreased from $# to $#, a reduction of @, or @ year-over-year, while stockholders' equity dropped from $# to $#, a decline of @, or @ in the same period.
+Revenue increased from $# in FY~ to $# in FY~, representing a growth rate of @ year-over-year.
+The gross profit grew from $# to $#, resulting in a gross margin of @ in FY~, up from @ in FY~.
+Operating income remained negative, at -$# in FY~ compared to -$# in FY~, indicating an improvement of @ in operating loss reduction.
+Net income declined from -$# to -$#, a deterioration of @ in loss magnitude.
+Operating cash flow turned positive at $# in FY~, up from a deficit of -$# in FY~, reflecting a significant improvement in cash generation.
+Total assets grew from $# to $#, a @ increase, while stockholders' equity rose from $# to $#, indicating a net increase of @ in equity.
+Net income rose to $# in FY~ from $# in FY~, a growth of @, or a @ increase.
+Cash flow from operations reached $# in FY~, up from $# in FY~, reflecting a growth of @, or a @.
+Stockholders' equity rose to $# in FY~ from $# in FY~, a growth of @, or a @ increase.
+Cash flow from operations remained strong at $# in FY~, up from $# in FY~, reflecting a year-over-year increase of @.
+Total assets grew to $# in FY~, up from $# in FY~, a @ increase, or a @ growth.
+Diluted earnings per share rose to $# in FY~ from $# in FY~, an increase of @ year-over-year, indicating improved profitability.
+Operating income turned from a loss of $# in FY~ to a profit of $# in FY~, indicating a significant turnaround in operational performance.
+Net income declined from a loss of $# in FY~ to a loss of $# in FY~, a reduction of @, or a @, or a 
+Revenue increased to $# in FY~ from $# in FY~, representing a growth rate of @ year-over-year.
+The gross profit margin improved to @ in ~, up from @ in ~.
+Operating income was -$# in ~ compared to $# in ~, indicating a significant deterioration in operating performance, with an operating margin of - @ in ~ versus a positive @ in ~.
+Net income turned positive at $# in ~, up from a loss of -$# in ~, reflecting a net profit margin of @ compared to - @ in the prior year.
+Cash flow from operations remained negative at -$# in ~, down from -$# in ~, indicating ongoing operating challenges.
+Total assets grew to $# in ~ from $# in ~, and stockholders' equity rose to $#, up from $#, suggesting a modest improvement in capital structure.
+Revenue decreased from $# in FY~ to $# in FY~, a decline of @, or @ year-over-year.
+Gross profit declined from $# to $#, representing a gross margin of @ in ~, down from @ in ~.
+Operating income remained negative, dropping from -$# to -$#, indicating an operating margin of @ loss in ~, compared to @ loss in ~.
+Net income declined sharply from -$# to -$#, a change of @, or a net profit margin of @ in ~, down from @ in ~.
+Cash flow from operations turned negative, falling from $# to -$#, a change of @, reflecting a deterioration in operating liquidity.
+Total assets decreased from $# to $#, a reduction of @, or a @ decline, while stockholders' equity dropped from $# to $#, a reduction of @, or a @, or a 
+The operating margin improved from @ in FY~ to @ in FY~.
+Net income rose significantly from $# in FY~ to $# in FY~, a growth of @ year-over-year.
+Gross profit rose from $# to $#, indicating a gross margin of @ in ~, up from @ in ~.
+Operating income remained negative, at -$# in ~ compared to -$# in ~, reflecting an improvement of @, or a reduction in loss by @ year-over-year.
+Net income declined to -$# in ~ from -$# in ~, a deterioration of @, or a worsening of @ in net loss.
+Cash flow from operations turned negative at -$# in ~, down from $# in ~, indicating a significant shift in liquidity.
+Stockholders' equity turned negative at -$# in ~, down from $# in ~, reflecting a decline of @, or a drop of @ in equity.
+Operating margin improved to @ in FY~ from @ in FY~, reflecting stronger cost control and scale efficiencies.
+Cash flow from operations reached $# in FY~, up from $# in FY~, indicating strong operational performance and liquidity.
+Total assets grew to $# in FY~ from $# in FY~, a year-over-year increase of @, or a @ increase in cash and cash equivalents.
+The revenue decline reflects a year-over-year change of @ growth rate.
+Gross profit was $# in FY~, down from $# in FY~, representing a gross margin of @ compared to @ in the prior year.
+Operating income was -$# in FY~, compared to -$# in FY~, indicating a worsening operating margin of @ decline in profitability.
+Net income declined from -$# to -$#, a reduction of @, or a @ improvement in loss magnitude.
+Cash flow from operations was -$# in FY~, a significant shift from $# in FY~, reflecting a deterioration in operating liquidity.
+Total assets decreased from $# to $#, and stockholders' equity fell from $# to $#, indicating a shrinking equity base despite a modest cash increase of @.
+Gross profit rose from $# to $#, indicating a gross margin improvement from @ in FY~ to @ in FY~.
+Operating income remained negative at -$# in FY~, compared to -$# in FY~, reflecting a narrowing loss by @ absolute improvement.
+Net income declined from -$# to -$#, a reduction of @, or a relative improvement of @ in loss magnitude.
+Cash flow from operations improved to $# in FY~, up from $# in FY~, a growth of @ year-over-year.
+Stockholders' equity deteriorated further to -$# in FY~, down from -$# in FY~, indicating a worsening capital position, with a decline of @.
+Gross profit rose from $# to $#, indicating a gross profit margin of @ in ~, up from @ in ~.
+Operating income remained negative, at -$# in ~ compared to -$# in ~, reflecting an improvement of @, or a reduction in loss by @ in absolute terms.
+Net income declined from -$# to -$#, a deterioration of @, or a worsening of @ in loss magnitude.
+Cash flow from operations was -$# in ~, up from -$# in ~, indicating a net improvement of @, or a @ improvement.
+Total assets grew from $# to $#, a @ increase, while stockholders' equity decreased from $# to $#, a decline of @, or a @ drop.
+Operating margin declined from @ in FY~ to @ in FY~, reflecting a @ reduction in operating efficiency.
+Net income decreased from $# to $#, a decline of @, or a drop of @ year-over-year.
+Cash flow from operations declined to $# in FY~ from $# in FY~, a reduction of @, or a @, or a 
+Revenue was $# in FY~ and decreased to $# in FY~, representing a decline of @, or a growth rate of @ year-over-year.
+Operating income was -$# in FY~ and improved to $# in FY~, reflecting a turnaround of @ (from loss to profit).
+Net income deteriorated from -$# in FY~ to -$# in FY~, a reduction in loss of @, or a loss reduction of @ (improving from a loss of $# per share to $# per share).
+Cash flow from operations improved from $# in FY~ to $# in FY~, a decrease of @, or a decline of @ — still positive.
+The gross profit margin improved to @ in FY~, up from # in FY~, reflecting a margin of @ improvement.
+Operating income rose to $# in FY~, compared to $# in FY~, yielding an operating margin of @ in ~, up from @ in ~.
+Net income turned positive at $# in FY~, compared to a loss of -$# in FY~, indicating a net improvement of @, or a change of @ year-over-year.
+Operating cash flow improved to $# in FY~, up from $# in FY~, reflecting a growth rate of @ and a cash flow margin of @ in ~.
+Total assets decreased slightly to $# in FY~ from $# in FY~, indicating a modest reduction of @, or a decline of @.
+Revenue was $# in FY~, a decrease of @, or @ from FY~.
+Operating income was $# in FY~, compared to $# in FY~, representing an operating margin of @ in ~ versus @ in ~.
+Net income rose to $# in FY~, up from $# in FY~, a growth of @ year-over-year.
+Cash flow from operations increased to $# in FY~, up from $# in FY~, reflecting a @ improvement.
+Total assets grew to $# in FY~, up from $# in FY~, a growth of @ or @ year-over-year.
+Stockholders' equity increased to $# in FY~, up from $# in FY~, a growth of @ and a year-over-year increase of @ in equity.
+Cash flow from operating activities decreased to $# in FY~ from $# in FY~, a decline of @, or a reduction of @.
+Total assets grew to $# in FY~ from $# in FY~, an increase of @, or a growth rate of @.
+Stockholders' equity increased to $# in FY~ from $# in FY~, a growth of @, or a year-over-year increase of @.
+Diluted earnings per share rose to $# in FY~ from $# in FY~, an increase of @ per share, or a growth rate of @ (same as net income growth).
+Operating margin in FY~ was @ compared to @ in FY~, indicating a slight erosion in operating efficiency.
+Net income declined from $# to $#, a drop of @, or a year-over-year change of @ in net profit.
+Cash flow from operations remained strong at $# in FY~, up from $# in FY~, reflecting a growth of @, or a @ increase.
+Total assets grew to $# in FY~, up from $#, and stockholders' equity rose to $#, up from $#, indicating a net increase of @ in equity.
+Operating income remained negative, at -$# in FY~ compared to -$# in FY~, reflecting an operating margin of @ versus - @ in FY~.
+Net income declined to -$# in FY~ from -$# in FY~, a change of @, or a decrease of @ in absolute terms.
+Cash flow from operations was -$# in FY~, a significant deterioration from -$# in FY~, indicating a worsening operating liquidity.
+Total assets grew to $# in FY~ from $# in FY~, and stockholders' equity increased to $#, up from $#, reflecting a growth of @ in equity.
+The gross profit margin improved from @ in FY~ to @ in FY~, showing minimal change despite revenue growth.
+Operating income rose from $# to $#, yielding an operating margin of @ in FY~, up from @ in FY~.
+Cash flow from operations decreased from $# to $#, a drop of @, or a reduction of @ in operating cash flow.
+Total assets declined from $# to $#, a reduction of @, or a decrease of @ in total assets.
+Stockholders' equity decreased from $# to $#, a drop of @, or a decline of @ in equity.
+Revenue was $# in FY~, a decrease of $@ from FY~.
+The revenue decline reflects a year-over-year change of @ in growth.
+Operating income was -$# in FY~, compared to -$# in FY~, representing an improvement of @ in operating income, or a margin that improved from - @ to - @ (as a negative percentage).
+Gross profit margin improved from @ in FY~ to @ in FY~.
+Operating income was -$# in FY~, compared to -$# in FY~, indicating an improvement of @, or a reduction in loss by @ year-over-year.
+Net income declined from -$# to -$#, a reduction of @, or a @, or a # improvement, which is a # improvement, or a # improvement, or a # improvement, or a # improvement, or a 
+Net income declined slightly to -$# in FY~ from -$# in FY~, a change of @, or a net income decline of @ year-over-year.
+Cash flow from operations deteriorated further, dropping to -$# in FY~ from -$# in FY~, a significant shift indicating reduced operating liquidity.
+Total assets increased to $# in FY~ from $# in FY~, while stockholders' equity declined to $# from $#, reflecting a net equity reduction of @.
+Operating margin in FY~ was @ compared to @ in FY~, indicating improved profitability despite lower revenue.
+Net income rose to $# in FY~ from $# in FY~, representing a growth rate of @ year-over-year.
+Operating cash flow decreased to $# in FY~ from $# in FY~, a decline of @, or a reduction of @ year-over-year.
+Total assets declined from $# to $#, a reduction of @, or a @, or a reduction of @ year-over-year.
+Total equity decreased from $# to $#, a drop of @, or a @ in FY~, indicating a shrinking equity base.
+Operating margin improved from @ in FY~ to @ in FY~, reflecting better cost control and scale.
+Net income turned positive, rising from -$# in FY~ to $# in FY~, a change of @, indicating a significant turnaround.
+Total assets grew to $# in FY~ from $# in FY~, a @ increase, or a @ growth.
+Stockholders' equity rose from $# to $#, an increase of @, or a @ growth, reflecting improved financial health and investor confidence.
+Net income fell from $# to $#, a drop of @, or @ year-over-year.
+Cash flow from operations remained stable at $# in FY~, up from $# in FY~, representing a @ increase.
+Total assets grew to $# in FY~ from $# in FY~, a @ increase, while stockholders' equity rose to $# from $#, a @ increase.
+Diluted earnings per share increased to $# per share in FY~ from $# per share in FY~, a growth of @ year-over-year.
+Operating cash flow rose to $# in FY~ from $# in FY~, reflecting a year-over-year increase of @, or @ growth.
+Total assets increased to $# in FY~ from $# in FY~, and stockholders' equity rose to $#, up from $#, indicating a net increase of @.
+Net income dropped from $# to $#, a decrease of @, or a year-over-year decline of @ (calculated as #).
+Cash flow from operations improved to $# in FY~ from $# in FY~, representing a growth of @, or a @ increase.
+Total assets declined from $# to $#, a reduction of @, or a decrease of @ year-over-year.
+Stockholders' equity decreased from $# to $#, an increase of @, or a growth of @ (calculated as @ increase).
+The gross profit margin improved to @ in FY~ from @ in FY~, showing slight margin compression despite revenue growth.
+Operating income turned positive at $# in FY~, up from a loss of $# in FY~, indicating a significant turnaround in profitability.
+Net income improved from a loss of $# in FY~ to a gain of $# in FY~, a change of @, or a growth rate of @ (absolute improvement).
+Cash flow from operations rose to $# in FY~ from $# in FY~, reflecting a # dollar increase, or a @ increase.
+Stockholders' equity deteriorated further to -$# in FY~ from -$# in FY~, indicating a widening deficit, with a change of @.
+The revenue decline reflects a growth rate of @ year-over-year.
+Gross profit margin improved slightly, with gross profit at $# in FY~, compared to $# in FY~, representing a margin of @ versus @ in the prior year.
+Operating income was -$# in FY~, down from -$# in FY~, indicating a worsening operating margin of @ versus @ in FY~.
+Net income declined to -$# in FY~, compared to -$# in FY~, a change of @, or a growth rate of @ in magnitude, though still negative.
+Cash flow from operations was -$# in FY~, improving from -$# in FY~, reflecting a reduction of @, or a @ improvement.
+Total assets decreased to $# in FY~, down from $# in FY~, a reduction of @, or a @ decline, while stockholders' equity fell to $# from $#, a drop of @, or a @ decrease.
+Gross profit rose from $# to $#, indicating a gross margin improvement from @ (downward) to @ (upward), or a gross margin of # / # = @ in ~ vs.
+Operating income declined further to -$# in ~ from -$# in ~, reflecting a worsening operating margin of @ in ~ vs.
+Net income deteriorated to -$# in ~ from -$# in ~, a decline of @, or a change of @ year-over-year.
+Cash flow from operations turned negative at -$# in ~, down from $# in ~, indicating a significant operating cash outflow.
+Total assets decreased from $# to $#, and stockholders' equity dropped from $# to $#, reflecting a decline in equity of @.
+Operating income was -$# in FY~, compared to -$# in FY~, indicating a worsening operating margin, with the operating loss increasing by @.
+The operating margin (as a percentage of revenue) was - @ in FY~, down from - @ in FY~.
+Net income declined from -$# in FY~ to -$# in FY~, a deterioration of @, or a @ decline.
+Cash flow from operations was -$# in FY~, a significant shift from $# in FY~, reflecting a deterioration of @ in positive cash flow.
+Stockholders' equity was -$# in FY~, down from -$# in FY~, a decline of @, indicating a worsening balance sheet position.
+Operating margin improved from @ in FY~ to @ in FY~.
+Net income rose from $# to $#, a growth of @ year-over-year.
+Cash flow from operations declined to $# in FY~ from $# in FY~, a decrease of @.
+Total assets grew to $# in FY~ from $# in FY~, an increase of @ year-over-year.
+Stockholders' equity increased to $# in FY~ from $# in FY~, a growth of @ year-over-year.
+Cash flow from operations decreased to $# in FY~ from $# in FY~, a drop of @, or a reduction of @ year-over-year.
+Total assets grew to $# in FY~ from $# in FY~, an increase of @, or a growth rate of @ year-over-year.
+Stockholders' equity rose to $# in FY~ from $# in FY~, an increase of @, or a growth rate of @ year-over-year.
+Revenue was $# in FY~, a decrease of $@ from $# in FY~.
+The revenue decline led to a year-over-year change of @ growth rate.
+Operating margin in FY~ was @ compared to @ in FY~, indicating no change in operating efficiency.
+Net income declined slightly from $# to $#, a change of @ or a @ drop.
+Operating cash flow remained stable at $# in FY~, up from $# in FY~, representing a @ increase.
+Stockholders' equity deteriorated further, falling from -$# to -$#, a decline of @ in negative equity, indicating a worsening balance sheet position.
+Operating income turned from a loss of $# in FY~ to a positive $# in FY~, indicating a significant turnaround in operating performance.
+Net income remained negative at -$# in FY~, compared to -$# in FY~, reflecting a deterioration in profitability despite improved operations.
+Cash flow from operations rose to $# in FY~ from $# in FY~, a growth of @, or @ year-over-year.
+Total assets decreased slightly from $# to $#, while stockholders' equity rose from $# to $#, indicating improved capital structure and retained earnings.
+Revenue was $# in FY~, down from $# in FY~, representing a decline of @, or a growth rate of @ year-over-year.
+Revenue was $# in FY~ and decreased to $# in FY~, a decline of @, or @ year-over-year.
+Revenue decreased to $# in FY~ from $# in FY~, a decline of @, or @ year-over-year.
+Cash flow from operations increased to $# in FY~ from $# in FY~, reflecting a growth of @, or @ year-over-year.
+Operating income remained negative, at -$# in FY~ compared to -$# in FY~, reflecting a worsening operating margin of @ versus @ in the prior year.
+Total assets grew to $# in FY~ from $# in FY~, an increase of @, or @ year-over-year.
+Stockholders' equity rose to $# in FY~ from $# in FY~, an increase of @, or @ year-over-year.
+Net income decreased from $# to $#, a drop of @, or @ year-over-year.
+Cash flow from operations increased to $# in FY~ from $# in FY~, a growth of @, or a @ increase.
+Total assets grew to $# in FY~ from $# in FY~, an increase of @, or a @ growth.
+The gross profit margin declined from @ in FY~ to @ in FY~.
+The gross profit margin improved from @ in FY~ to @ in FY~.
+Net income rose to $# in FY~ from $# in FY~, an increase of @, or a growth rate of @.
+Revenue increased from $# in FY~ to $# in FY~, representing a growth of @, or a growth rate of @ year-over-year.
+The revenue decline corresponds to a growth rate of @ year-over-year.
+Gross profit rose from $# to $#, indicating a gross profit margin of @ in FY~, up from @ in FY~.
+Net income fell from $# to $#, a decrease of @, or a decline of @ year-over-year.
+Revenue was $# in FY~, up from $# in FY~, representing a growth of @, or @ year-over-year.
+Revenue increased to $# in FY~ from $# in FY~, representing a growth of @, or a growth rate of @ annually.
+Operating margin improved to @ in FY~, up from @ in FY~.
+Revenue decreased to $# in FY~ from $# in FY~, a decline of @, or a growth rate of @ year-over-year.
+Net income rose to $# in FY~ from $# in FY~, a growth of @, or @ year-over-year.
+Revenue increased to $# in FY~ from $# in FY~, representing a growth of @, or a year-over-year growth rate of @.
+Operating margin declined from @ in FY~ to @ in FY~.
+Revenue was $# in FY~, a decrease of @ from $# in FY~.
+Operating margin improved to @ in FY~ from @ in FY~.
+Revenue increased to $# in FY~ from $# in FY~, representing a growth of @, or a growth rate of @ year-over-year.
+Revenue increased to $# in FY~ from $# in FY~, representing a growth of @, or @ year-over-year.

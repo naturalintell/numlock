@@ -1,0 +1,11 @@
+name: Bug
+description: Numlock crashes or does not start
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened, description: What you ran and what it printed, render: text }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Engine and system, placeholder: "vLLM 0.12, Linux, numlock 0.1.0" }

@@ -1,0 +1,8 @@
+name: Idea or question
+description: A use, an engine or a kind of source that Numlock should support
+labels: [idea]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What would you like to do? }
+    validations: { required: true }

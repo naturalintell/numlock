@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "numlock"
+version = "0.1.0"
+description = "AI that can't make up numbers: every number an LLM writes is copied from a source or calculated from one, with a receipt."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Natural Intelligence" }]
+keywords = ["llm", "hallucination", "constrained-decoding", "grounding", "provenance", "citations", "finance", "mlx", "vllm", "sglang"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["numpy>=1.24"]
+
+[project.urls]
+Homepage = "https://natural.inc/numlock/"
+Demo = "https://huggingface.co/spaces/naturalinc/numlock"
+Source = "https://github.com/naturalintell/numlock"
+Issues = "https://github.com/naturalintell/numlock/issues"
+
+[project.optional-dependencies]
+mlx = ["mlx-lm>=0.30"]
+hf = ["transformers>=4.50", "torch>=2.4"]
+test = ["pytest", "pytest-xdist", "transformers", "torch>=2.4"]
+
+[project.scripts]
+numlock-verify = "numlock.verify:cli"
+
+[project.entry-points."vllm.logits_processors"]
+numlock = "numlock.engines.vllm:LedgerLogitsProcessor"
+
+[tool.setuptools.packages.find]
+include = ["numlock*"]
+
+[tool.setuptools.package-data]
+numlock = ["phrases.txt"]
+
+[tool.pytest.ini_options]
+addopts = "-q -n 8"
+testpaths = ["tests"]

@@ -1,0 +1,7470 @@
+[
+{
+"id": "0000763744-26-000011",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 4122017000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 3741208000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 980295000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 879715000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 279922000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 218237000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 188250000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": 142867000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 7.57,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": 5.6,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 330976000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 370284000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 222615000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 165756000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 3175987000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 2894739000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 1360833000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 1386886000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0000768835-24-000026",
+"facts": [
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 4722099000,
+"unit": "USD"
+},
+{
+"name": "revenue_2023",
+"label": "Revenue",
+"period": "FY2023",
+"value": 5468329000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 1686611000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2023",
+"label": "Gross profit",
+"period": "FY2023",
+"value": 1913503000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": -387357000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2023",
+"label": "Operating income",
+"period": "FY2023",
+"value": -261500000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -481876000,
+"unit": "USD"
+},
+{
+"name": "net_income_2023",
+"label": "Net income",
+"period": "FY2023",
+"value": -210708000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -16.53,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2023",
+"label": "Diluted earnings per share",
+"period": "FY2023",
+"value": -7.3,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": -251960000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2023",
+"label": "Cash flow from operating activities",
+"period": "FY2023",
+"value": -144286000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 46411000,
+"unit": "USD"
+},
+{
+"name": "cash_2023",
+"label": "Cash and cash equivalents",
+"period": "FY2023",
+"value": 44730000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 3325309000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2023",
+"label": "Total assets",
+"period": "FY2023",
+"value": 3690931000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 284495000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2023",
+"label": "Stockholders' equity",
+"period": "FY2023",
+"value": 763907000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0000773910-19-000009",
+"facts": [
+{
+"name": "revenue_2018",
+"label": "Revenue",
+"period": "FY2018",
+"value": 13382000000,
+"unit": "USD"
+},
+{
+"name": "revenue_2017",
+"label": "Revenue",
+"period": "FY2017",
+"value": 11908000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2018",
+"label": "Operating income",
+"period": "FY2018",
+"value": 2619000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2017",
+"label": "Operating income",
+"period": "FY2017",
+"value": -565000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2018",
+"label": "Net income",
+"period": "FY2018",
+"value": 615000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2017",
+"label": "Net income",
+"period": "FY2017",
+"value": -456000000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2018",
+"label": "Diluted earnings per share",
+"period": "FY2018",
+"value": 1.2,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2017",
+"label": "Diluted earnings per share",
+"period": "FY2017",
+"value": -0.85,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2018",
+"label": "Cash flow from operating activities",
+"period": "FY2018",
+"value": 5929000000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2017",
+"label": "Cash flow from operating activities",
+"period": "FY2017",
+"value": 4009000000,
+"unit": "USD"
+},
+{
+"name": "cash_2018",
+"label": "Cash and cash equivalents",
+"period": "FY2018",
+"value": 1295000000,
+"unit": "USD"
+},
+{
+"name": "cash_2017",
+"label": "Cash and cash equivalents",
+"period": "FY2017",
+"value": 4553000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2018",
+"label": "Total assets",
+"period": "FY2018",
+"value": 40376000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2017",
+"label": "Total assets",
+"period": "FY2017",
+"value": 42086000000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2018",
+"label": "Stockholders' equity",
+"period": "FY2018",
+"value": 8496000000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2017",
+"label": "Stockholders' equity",
+"period": "FY2017",
+"value": 10696000000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0000785786-26-000067",
+"facts": [
+{
+"name": "revenue_2026",
+"label": "Revenue",
+"period": "FY2026",
+"value": 4964957000,
+"unit": "USD"
+},
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 4032966000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2026",
+"label": "Gross profit",
+"period": "FY2026",
+"value": 502669000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 406514000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2026",
+"label": "Operating income",
+"period": "FY2026",
+"value": 263837000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 202371000,
+"unit": "USD"
+},
+{
+"name": "net_income_2026",
+"label": "Net income",
+"period": "FY2026",
+"value": 202490000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 172885000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2026",
+"label": "Diluted earnings per share",
+"period": "FY2026",
+"value": 7.41,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 6.26,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2026",
+"label": "Cash flow from operating activities",
+"period": "FY2026",
+"value": 61791000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 249231000,
+"unit": "USD"
+},
+{
+"name": "cash_2026",
+"label": "Cash and cash equivalents",
+"period": "FY2026",
+"value": 281176000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 306464000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2026",
+"label": "Total assets",
+"period": "FY2026",
+"value": 3933937000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 3137110000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2026",
+"label": "Stockholders' equity",
+"period": "FY2026",
+"value": 1573108000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 1454588000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0000789460-26-000015",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 36916600000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 42168000000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 947800000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 1026400000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": -564700000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 210600000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": -614400000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": 67400000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": -10.99,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": 1.13,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 292900000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 259900000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 193500000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 382900000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 5863900000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 6731800000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 1299100000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 1948700000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0000790816-26-000008",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 484454000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 505517000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 299260000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 318187000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 26659000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 54880000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": -178247000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -195907000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": -1.03,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -1.14,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 116701000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 181125000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 32284000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 90229000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 3586240000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 3492213000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 792732000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 1038635000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001437749-26-010712",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 279385000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 317519000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": -1520000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": -4306000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": -5601000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -8636000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": -0.38,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -0.58,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": -766000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": -15674000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 1010000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 81000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 99072000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 101896000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 27362000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 32963000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001104659-26-018541",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 2438500000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 2252200000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 1206000000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 1062000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 448100000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 390400000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 340800000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": 291200000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 10.17,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": 8.69,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 402000000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 361100000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 405500000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 386900000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 2881200000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 2397000000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 2027700000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 1707900000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001628280-16-011964",
+"facts": [
+{
+"name": "revenue_2015",
+"label": "Revenue",
+"period": "FY2015",
+"value": 804368000,
+"unit": "USD"
+},
+{
+"name": "revenue_2014",
+"label": "Revenue",
+"period": "FY2014",
+"value": 689929000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2015",
+"label": "Operating income",
+"period": "FY2015",
+"value": 65388000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2014",
+"label": "Operating income",
+"period": "FY2014",
+"value": 41044000,
+"unit": "USD"
+},
+{
+"name": "net_income_2015",
+"label": "Net income",
+"period": "FY2015",
+"value": -448000,
+"unit": "USD"
+},
+{
+"name": "net_income_2014",
+"label": "Net income",
+"period": "FY2014",
+"value": -8942000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2015",
+"label": "Diluted earnings per share",
+"period": "FY2015",
+"value": -0.02,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2014",
+"label": "Diluted earnings per share",
+"period": "FY2014",
+"value": -0.38,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2015",
+"label": "Cash flow from operating activities",
+"period": "FY2015",
+"value": 101007000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2014",
+"label": "Cash flow from operating activities",
+"period": "FY2014",
+"value": 39003000,
+"unit": "USD"
+},
+{
+"name": "cash_2015",
+"label": "Cash and cash equivalents",
+"period": "FY2015",
+"value": 102511000,
+"unit": "USD"
+},
+{
+"name": "cash_2014",
+"label": "Cash and cash equivalents",
+"period": "FY2014",
+"value": 97537000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2015",
+"label": "Total assets",
+"period": "FY2015",
+"value": 912658000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2014",
+"label": "Total assets",
+"period": "FY2014",
+"value": 893617000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2015",
+"label": "Stockholders' equity",
+"period": "FY2015",
+"value": 289771000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2014",
+"label": "Stockholders' equity",
+"period": "FY2014",
+"value": 288545000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0000801898-16-000280",
+"facts": [
+{
+"name": "revenue_2016",
+"label": "Revenue",
+"period": "FY2016",
+"value": 2371400000,
+"unit": "USD"
+},
+{
+"name": "revenue_2015",
+"label": "Revenue",
+"period": "FY2015",
+"value": 3172147000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2016",
+"label": "Operating income",
+"period": "FY2016",
+"value": -41412000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2015",
+"label": "Operating income",
+"period": "FY2015",
+"value": -1109389000,
+"unit": "USD"
+},
+{
+"name": "net_income_2016",
+"label": "Net income",
+"period": "FY2016",
+"value": -58379000,
+"unit": "USD"
+},
+{
+"name": "net_income_2015",
+"label": "Net income",
+"period": "FY2015",
+"value": -1178004000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2016",
+"label": "Diluted earnings per share",
+"period": "FY2016",
+"value": -0.59,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2015",
+"label": "Diluted earnings per share",
+"period": "FY2015",
+"value": -12.08,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2016",
+"label": "Cash flow from operating activities",
+"period": "FY2016",
+"value": 253641000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2015",
+"label": "Cash flow from operating activities",
+"period": "FY2015",
+"value": 355333000,
+"unit": "USD"
+},
+{
+"name": "cash_2016",
+"label": "Cash and cash equivalents",
+"period": "FY2016",
+"value": 276709000,
+"unit": "USD"
+},
+{
+"name": "cash_2015",
+"label": "Cash and cash equivalents",
+"period": "FY2015",
+"value": 102885000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2016",
+"label": "Total assets",
+"period": "FY2016",
+"value": 3426431000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2015",
+"label": "Total assets",
+"period": "FY2015",
+"value": 3712446000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2016",
+"label": "Stockholders' equity",
+"period": "FY2016",
+"value": 1381706000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2015",
+"label": "Stockholders' equity",
+"period": "FY2015",
+"value": 1420009000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0000805928-26-000031",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 225208000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 187338000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 167353000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 141977000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": -7849000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": -3287000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": -15703000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -9964000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": -0.34,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -0.23,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 812000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 4535000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 35548000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 27554000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 221687000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 203728000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 128847000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 103907000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0000809248-24-000048",
+"facts": [
+{
+"name": "revenue_2023",
+"label": "Revenue",
+"period": "FY2023",
+"value": 1876504000,
+"unit": "USD"
+},
+{
+"name": "revenue_2023",
+"label": "Revenue",
+"period": "FY2023",
+"value": 1730440000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2023",
+"label": "Operating income",
+"period": "FY2023",
+"value": 66506000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2023",
+"label": "Operating income",
+"period": "FY2023",
+"value": -45520000,
+"unit": "USD"
+},
+{
+"name": "net_income_2023",
+"label": "Net income",
+"period": "FY2023",
+"value": 33796000,
+"unit": "USD"
+},
+{
+"name": "net_income_2023",
+"label": "Net income",
+"period": "FY2023",
+"value": -75572000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2023",
+"label": "Diluted earnings per share",
+"period": "FY2023",
+"value": 0.53,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2023",
+"label": "Diluted earnings per share",
+"period": "FY2023",
+"value": -1.49,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2023",
+"label": "Cash flow from operating activities",
+"period": "FY2023",
+"value": 139148000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2023",
+"label": "Cash flow from operating activities",
+"period": "FY2023",
+"value": 20804000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2023",
+"label": "Total assets",
+"period": "FY2023",
+"value": 1592492000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2023",
+"label": "Total assets",
+"period": "FY2023",
+"value": 1607718000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2023",
+"label": "Stockholders' equity",
+"period": "FY2023",
+"value": 185233000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2023",
+"label": "Stockholders' equity",
+"period": "FY2023",
+"value": 150842000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001558370-18-001359",
+"facts": [
+{
+"name": "revenue_2017",
+"label": "Revenue",
+"period": "FY2017",
+"value": 619811000,
+"unit": "USD"
+},
+{
+"name": "revenue_2016",
+"label": "Revenue",
+"period": "FY2016",
+"value": 514246000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2017",
+"label": "Operating income",
+"period": "FY2017",
+"value": 42174000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2016",
+"label": "Operating income",
+"period": "FY2016",
+"value": 24522000,
+"unit": "USD"
+},
+{
+"name": "net_income_2017",
+"label": "Net income",
+"period": "FY2017",
+"value": 21101000,
+"unit": "USD"
+},
+{
+"name": "net_income_2016",
+"label": "Net income",
+"period": "FY2016",
+"value": 13797000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2017",
+"label": "Diluted earnings per share",
+"period": "FY2017",
+"value": 0.42,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2016",
+"label": "Diluted earnings per share",
+"period": "FY2016",
+"value": 0.27,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2017",
+"label": "Cash flow from operating activities",
+"period": "FY2017",
+"value": 64591000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2016",
+"label": "Cash flow from operating activities",
+"period": "FY2016",
+"value": 68972000,
+"unit": "USD"
+},
+{
+"name": "cash_2017",
+"label": "Cash and cash equivalents",
+"period": "FY2017",
+"value": 42328000,
+"unit": "USD"
+},
+{
+"name": "cash_2016",
+"label": "Cash and cash equivalents",
+"period": "FY2016",
+"value": 37984000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2017",
+"label": "Total assets",
+"period": "FY2017",
+"value": 854584000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2016",
+"label": "Total assets",
+"period": "FY2016",
+"value": 775218000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2017",
+"label": "Stockholders' equity",
+"period": "FY2017",
+"value": 424421000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2016",
+"label": "Stockholders' equity",
+"period": "FY2016",
+"value": 381143000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0000814547-26-000042",
+"facts": [
+{
+"name": "revenue_2026",
+"label": "Revenue",
+"period": "FY2026",
+"value": 2534873000,
+"unit": "USD"
+},
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 1990869000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2026",
+"label": "Operating income",
+"period": "FY2026",
+"value": 1265694000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 924850000,
+"unit": "USD"
+},
+{
+"name": "net_income_2026",
+"label": "Net income",
+"period": "FY2026",
+"value": 834967000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 651946000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2026",
+"label": "Diluted earnings per share",
+"period": "FY2026",
+"value": 36.32,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 26.54,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2026",
+"label": "Cash flow from operating activities",
+"period": "FY2026",
+"value": 1072065000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 778807000,
+"unit": "USD"
+},
+{
+"name": "cash_2026",
+"label": "Cash and cash equivalents",
+"period": "FY2026",
+"value": 217599000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 134136000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2026",
+"label": "Total assets",
+"period": "FY2026",
+"value": 2075022000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 1868133000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2026",
+"label": "Stockholders' equity",
+"period": "FY2026",
+"value": -3873211000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": -1745784000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001571049-17-001894",
+"facts": [
+{
+"name": "revenue_2016",
+"label": "Revenue",
+"period": "FY2016",
+"value": 1170455000,
+"unit": "USD"
+},
+{
+"name": "revenue_2015",
+"label": "Revenue",
+"period": "FY2015",
+"value": 1080438000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2016",
+"label": "Operating income",
+"period": "FY2016",
+"value": 190977000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2015",
+"label": "Operating income",
+"period": "FY2015",
+"value": 194608000,
+"unit": "USD"
+},
+{
+"name": "net_income_2016",
+"label": "Net income",
+"period": "FY2016",
+"value": 97905000,
+"unit": "USD"
+},
+{
+"name": "net_income_2015",
+"label": "Net income",
+"period": "FY2015",
+"value": 105418000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2016",
+"label": "Diluted earnings per share",
+"period": "FY2016",
+"value": 2.57,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2015",
+"label": "Diluted earnings per share",
+"period": "FY2015",
+"value": 2.65,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2016",
+"label": "Cash flow from operating activities",
+"period": "FY2016",
+"value": 227088000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2015",
+"label": "Cash flow from operating activities",
+"period": "FY2015",
+"value": 172314000,
+"unit": "USD"
+},
+{
+"name": "cash_2016",
+"label": "Cash and cash equivalents",
+"period": "FY2016",
+"value": 5903000,
+"unit": "USD"
+},
+{
+"name": "cash_2015",
+"label": "Cash and cash equivalents",
+"period": "FY2015",
+"value": 5808000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2016",
+"label": "Total assets",
+"period": "FY2016",
+"value": 1789265000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2015",
+"label": "Total assets",
+"period": "FY2015",
+"value": 1535950000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2016",
+"label": "Stockholders' equity",
+"period": "FY2016",
+"value": 572542000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2015",
+"label": "Stockholders' equity",
+"period": "FY2015",
+"value": 564186000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001193125-26-034532",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 17258000000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 16544000000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 8938000000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 8064000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 2157000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": -303000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 1410000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -1639000000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 1.21,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -1.45,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 1649000000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 1247000000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 3556000000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 3300000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 40748000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 39326000000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 7910000000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 5373000000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0000821483-26-000005",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 7464650000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 7974457000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 538758000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 47628000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 369391000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -33322000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 7.16,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -0.59,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 445337000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 83776000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 164113000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 191921000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 3833689000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 3829371000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 1511540000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 1191302000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0000827052-26-000012",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 19317000000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 17599000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 7093000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 2930000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 4459000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": 1284000000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 11.55,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": 3.31,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 5800000000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 5014000000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 158000000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 193000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 94026000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 85579000000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 17579000000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 15565000000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001558370-23-018600",
+"facts": [
+{
+"name": "revenue_2023",
+"label": "Revenue",
+"period": "FY2023",
+"value": 404015000,
+"unit": "USD"
+},
+{
+"name": "revenue_2022",
+"label": "Revenue",
+"period": "FY2022",
+"value": 325660000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2023",
+"label": "Operating income",
+"period": "FY2023",
+"value": 53607000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2022",
+"label": "Operating income",
+"period": "FY2022",
+"value": 58825000,
+"unit": "USD"
+},
+{
+"name": "net_income_2023",
+"label": "Net income",
+"period": "FY2023",
+"value": 33182000,
+"unit": "USD"
+},
+{
+"name": "net_income_2022",
+"label": "Net income",
+"period": "FY2022",
+"value": 44671000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2023",
+"label": "Diluted earnings per share",
+"period": "FY2023",
+"value": 3.48,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2022",
+"label": "Diluted earnings per share",
+"period": "FY2022",
+"value": 4.7,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2023",
+"label": "Cash flow from operating activities",
+"period": "FY2023",
+"value": 74336000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2022",
+"label": "Cash flow from operating activities",
+"period": "FY2022",
+"value": 34859000,
+"unit": "USD"
+},
+{
+"name": "cash_2023",
+"label": "Cash and cash equivalents",
+"period": "FY2023",
+"value": 49019000,
+"unit": "USD"
+},
+{
+"name": "cash_2022",
+"label": "Cash and cash equivalents",
+"period": "FY2022",
+"value": 315495000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2023",
+"label": "Total assets",
+"period": "FY2023",
+"value": 600806000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2022",
+"label": "Total assets",
+"period": "FY2022",
+"value": 611580000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2023",
+"label": "Stockholders' equity",
+"period": "FY2023",
+"value": 408306000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2022",
+"label": "Stockholders' equity",
+"period": "FY2022",
+"value": 372829000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0000837465-26-000010",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 2060100000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 2077700000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 867600000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 887000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 128100000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 152900000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": -409300000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -1447700000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": -2.2,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -7.23,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 334000000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 382000000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 903200000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 445000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 7286000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 7636100000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 2068900000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 2407700000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001628280-26-009043",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 37447000000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 35572000000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 13528000000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 12701000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 5440000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 4925000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 3753000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": 3492000000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 5.51,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": 5.02,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 5625000000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 4989000000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 4096000000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 3720000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 58329000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 50613000000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 24004000000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 21607000000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001193125-26-067506",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 360523000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 488200000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 174745000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 240107000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 14080000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 74734000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": -43310000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": 39217000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": -0.38,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": 0.33,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 107966000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 61917000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 124105000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 101457000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 718483000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 796506000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 383246000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 465258000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001213900-23-025186",
+"facts": [
+{
+"name": "revenue_2022",
+"label": "Revenue",
+"period": "FY2022",
+"value": 146035000,
+"unit": "USD"
+},
+{
+"name": "revenue_2021",
+"label": "Revenue",
+"period": "FY2021",
+"value": 55676000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2022",
+"label": "Gross profit",
+"period": "FY2022",
+"value": 64792000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2021",
+"label": "Gross profit",
+"period": "FY2021",
+"value": 9220000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2022",
+"label": "Operating income",
+"period": "FY2022",
+"value": -11792000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2021",
+"label": "Operating income",
+"period": "FY2021",
+"value": -37896000,
+"unit": "USD"
+},
+{
+"name": "net_income_2022",
+"label": "Net income",
+"period": "FY2022",
+"value": -47069000,
+"unit": "USD"
+},
+{
+"name": "net_income_2021",
+"label": "Net income",
+"period": "FY2021",
+"value": -36428000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2022",
+"label": "Diluted earnings per share",
+"period": "FY2022",
+"value": -0.36,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2021",
+"label": "Diluted earnings per share",
+"period": "FY2021",
+"value": -0.32,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2022",
+"label": "Cash flow from operating activities",
+"period": "FY2022",
+"value": 46011000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2021",
+"label": "Cash flow from operating activities",
+"period": "FY2021",
+"value": -31336000,
+"unit": "USD"
+},
+{
+"name": "cash_2022",
+"label": "Cash and cash equivalents",
+"period": "FY2022",
+"value": 500316000,
+"unit": "USD"
+},
+{
+"name": "cash_2021",
+"label": "Cash and cash equivalents",
+"period": "FY2021",
+"value": 96619000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2022",
+"label": "Total assets",
+"period": "FY2022",
+"value": 1682358000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2021",
+"label": "Total assets",
+"period": "FY2021",
+"value": 177811000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2022",
+"label": "Stockholders' equity",
+"period": "FY2022",
+"value": 770644000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2021",
+"label": "Stockholders' equity",
+"period": "FY2021",
+"value": 144100000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0000858470-26-000073",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 7294000000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 5461000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 2452000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 1389000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 1717000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": 1121000000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 2.24,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": 1.5,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 4021000000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 2795000000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 114000000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 2038000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 24241000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 21625000000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 14838000000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 13122000000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0000861459-26-000004",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 4424379000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 4007574000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 711216000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 572697000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 282446000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 207363000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 193003000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": 126346000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 3.86,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": 2.62,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 468916000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 456343000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 529220000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 578330000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 4030393000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 3025655000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 1179048000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 1015226000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001193125-26-233537",
+"facts": [
+{
+"name": "revenue_2026",
+"label": "Revenue",
+"period": "FY2026",
+"value": 890096000,
+"unit": "USD"
+},
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 725006000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2026",
+"label": "Gross profit",
+"period": "FY2026",
+"value": 411970000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 321527000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2026",
+"label": "Operating income",
+"period": "FY2026",
+"value": 18487000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": -19802000,
+"unit": "USD"
+},
+{
+"name": "net_income_2026",
+"label": "Net income",
+"period": "FY2026",
+"value": -14897000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": -73010000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2026",
+"label": "Diluted earnings per share",
+"period": "FY2026",
+"value": -0.08,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": -0.39,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2026",
+"label": "Cash flow from operating activities",
+"period": "FY2026",
+"value": 163069000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 61913000,
+"unit": "USD"
+},
+{
+"name": "cash_2026",
+"label": "Cash and cash equivalents",
+"period": "FY2026",
+"value": 168753000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 121334000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2026",
+"label": "Total assets",
+"period": "FY2026",
+"value": 1416175000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 1420961000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2026",
+"label": "Stockholders' equity",
+"period": "FY2026",
+"value": 954747000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 929555000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0000867773-23-000026",
+"facts": [
+{
+"name": "revenue_2023",
+"label": "Revenue",
+"period": "FY2023",
+"value": 1741072000,
+"unit": "USD"
+},
+{
+"name": "revenue_2022",
+"label": "Revenue",
+"period": "FY2022",
+"value": 1132029000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2023",
+"label": "Gross profit",
+"period": "FY2023",
+"value": 363903000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2022",
+"label": "Gross profit",
+"period": "FY2022",
+"value": 229311000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2023",
+"label": "Operating income",
+"period": "FY2023",
+"value": -492000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2022",
+"label": "Operating income",
+"period": "FY2022",
+"value": 14754000,
+"unit": "USD"
+},
+{
+"name": "net_income_2023",
+"label": "Net income",
+"period": "FY2023",
+"value": 56037000,
+"unit": "USD"
+},
+{
+"name": "net_income_2022",
+"label": "Net income",
+"period": "FY2022",
+"value": -37358000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2023",
+"label": "Diluted earnings per share",
+"period": "FY2023",
+"value": 0.32,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2022",
+"label": "Diluted earnings per share",
+"period": "FY2022",
+"value": -0.22,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2023",
+"label": "Cash flow from operating activities",
+"period": "FY2023",
+"value": -181482000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2022",
+"label": "Cash flow from operating activities",
+"period": "FY2022",
+"value": -44476000,
+"unit": "USD"
+},
+{
+"name": "cash_2023",
+"label": "Cash and cash equivalents",
+"period": "FY2023",
+"value": 377026000,
+"unit": "USD"
+},
+{
+"name": "cash_2022",
+"label": "Cash and cash equivalents",
+"period": "FY2022",
+"value": 123735000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2023",
+"label": "Total assets",
+"period": "FY2023",
+"value": 1780007000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2022",
+"label": "Total assets",
+"period": "FY2022",
+"value": 1554806000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2023",
+"label": "Stockholders' equity",
+"period": "FY2023",
+"value": 574851000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2022",
+"label": "Stockholders' equity",
+"period": "FY2022",
+"value": 388389000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0000873044-18-000025",
+"facts": [
+{
+"name": "revenue_2017",
+"label": "Revenue",
+"period": "FY2017",
+"value": 133768000,
+"unit": "USD"
+},
+{
+"name": "revenue_2016",
+"label": "Revenue",
+"period": "FY2016",
+"value": 212392000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2017",
+"label": "Gross profit",
+"period": "FY2017",
+"value": 20770000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2016",
+"label": "Gross profit",
+"period": "FY2016",
+"value": 56088000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2017",
+"label": "Operating income",
+"period": "FY2017",
+"value": -46783000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2016",
+"label": "Operating income",
+"period": "FY2016",
+"value": -9659000,
+"unit": "USD"
+},
+{
+"name": "net_income_2017",
+"label": "Net income",
+"period": "FY2017",
+"value": -52604000,
+"unit": "USD"
+},
+{
+"name": "net_income_2016",
+"label": "Net income",
+"period": "FY2016",
+"value": -10251000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2017",
+"label": "Diluted earnings per share",
+"period": "FY2017",
+"value": -1.35,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2016",
+"label": "Diluted earnings per share",
+"period": "FY2016",
+"value": -0.27,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2017",
+"label": "Cash flow from operating activities",
+"period": "FY2017",
+"value": -11888000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2016",
+"label": "Cash flow from operating activities",
+"period": "FY2016",
+"value": 9809000,
+"unit": "USD"
+},
+{
+"name": "cash_2017",
+"label": "Cash and cash equivalents",
+"period": "FY2017",
+"value": 8124000,
+"unit": "USD"
+},
+{
+"name": "cash_2016",
+"label": "Cash and cash equivalents",
+"period": "FY2016",
+"value": 33087000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2017",
+"label": "Total assets",
+"period": "FY2017",
+"value": 66029000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2016",
+"label": "Total assets",
+"period": "FY2016",
+"value": 128185000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2017",
+"label": "Stockholders' equity",
+"period": "FY2017",
+"value": 6550000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2016",
+"label": "Stockholders' equity",
+"period": "FY2016",
+"value": 56556000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001628280-17-001384",
+"facts": [
+{
+"name": "revenue_2016",
+"label": "Revenue",
+"period": "FY2016",
+"value": 86386000,
+"unit": "USD"
+},
+{
+"name": "revenue_2015",
+"label": "Revenue",
+"period": "FY2015",
+"value": 78649000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2016",
+"label": "Gross profit",
+"period": "FY2016",
+"value": 25041000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2015",
+"label": "Gross profit",
+"period": "FY2015",
+"value": 18385000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2016",
+"label": "Operating income",
+"period": "FY2016",
+"value": 7797000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2015",
+"label": "Operating income",
+"period": "FY2015",
+"value": 2055000,
+"unit": "USD"
+},
+{
+"name": "net_income_2016",
+"label": "Net income",
+"period": "FY2016",
+"value": 6378000,
+"unit": "USD"
+},
+{
+"name": "net_income_2015",
+"label": "Net income",
+"period": "FY2015",
+"value": -577000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2016",
+"label": "Diluted earnings per share",
+"period": "FY2016",
+"value": 0.05,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2015",
+"label": "Diluted earnings per share",
+"period": "FY2015",
+"value": 0,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2016",
+"label": "Cash flow from operating activities",
+"period": "FY2016",
+"value": 7289000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2015",
+"label": "Cash flow from operating activities",
+"period": "FY2015",
+"value": -825000,
+"unit": "USD"
+},
+{
+"name": "cash_2016",
+"label": "Cash and cash equivalents",
+"period": "FY2016",
+"value": 1722000,
+"unit": "USD"
+},
+{
+"name": "cash_2015",
+"label": "Cash and cash equivalents",
+"period": "FY2015",
+"value": 0,
+"unit": "USD"
+},
+{
+"name": "total_assets_2016",
+"label": "Total assets",
+"period": "FY2016",
+"value": 29395000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2015",
+"label": "Total assets",
+"period": "FY2015",
+"value": 26009000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2016",
+"label": "Stockholders' equity",
+"period": "FY2016",
+"value": 10357000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2015",
+"label": "Stockholders' equity",
+"period": "FY2015",
+"value": 2295000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0000876883-26-000010",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 2909000000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 2841216000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 159001000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 133068000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 29101000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": 2259000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 291028000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 142859000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 104537000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 131339000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 4214547000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 3908221000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 758393000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 331731000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001382821-25-000046",
+"facts": [
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 1042979000,
+"unit": "USD"
+},
+{
+"name": "revenue_2023",
+"label": "Revenue",
+"period": "FY2023",
+"value": 976672000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 364201000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2023",
+"label": "Gross profit",
+"period": "FY2023",
+"value": 329819000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": -155255000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2023",
+"label": "Operating income",
+"period": "FY2023",
+"value": -218055000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -164801000,
+"unit": "USD"
+},
+{
+"name": "net_income_2023",
+"label": "Net income",
+"period": "FY2023",
+"value": -130026000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -1.36,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2023",
+"label": "Diluted earnings per share",
+"period": "FY2023",
+"value": -1.16,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": -32307000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2023",
+"label": "Cash flow from operating activities",
+"period": "FY2023",
+"value": 56758000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 124743000,
+"unit": "USD"
+},
+{
+"name": "cash_2023",
+"label": "Cash and cash equivalents",
+"period": "FY2023",
+"value": 149759000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 1012457000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2023",
+"label": "Total assets",
+"period": "FY2023",
+"value": 1153648000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": -82668000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2023",
+"label": "Stockholders' equity",
+"period": "FY2023",
+"value": 2748000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001104659-26-124497",
+"facts": [
+{
+"name": "revenue_2026",
+"label": "Revenue",
+"period": "FY2026",
+"value": 19885000000,
+"unit": "USD"
+},
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 17262000000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2026",
+"label": "Gross profit",
+"period": "FY2026",
+"value": 7206000000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 6079000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2026",
+"label": "Operating income",
+"period": "FY2026",
+"value": 3991000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 3211000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2026",
+"label": "Net income",
+"period": "FY2026",
+"value": 3253000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 1842000000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2026",
+"label": "Diluted earnings per share",
+"period": "FY2026",
+"value": 11.06,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 6.16,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2026",
+"label": "Cash flow from operating activities",
+"period": "FY2026",
+"value": 4525000000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 4139000000,
+"unit": "USD"
+},
+{
+"name": "cash_2026",
+"label": "Cash and cash equivalents",
+"period": "FY2026",
+"value": 1697000000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 1255000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2026",
+"label": "Total assets",
+"period": "FY2026",
+"value": 26672000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 25081000000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001628280-26-059261",
+"facts": [
+{
+"name": "revenue_2026",
+"label": "Revenue",
+"period": "FY2026",
+"value": 678927000,
+"unit": "USD"
+},
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 696162000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2026",
+"label": "Gross profit",
+"period": "FY2026",
+"value": 151544000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 161004000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2026",
+"label": "Operating income",
+"period": "FY2026",
+"value": -43195000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": -28436000,
+"unit": "USD"
+},
+{
+"name": "net_income_2026",
+"label": "Net income",
+"period": "FY2026",
+"value": -42265000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": -96976000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2026",
+"label": "Diluted earnings per share",
+"period": "FY2026",
+"value": -1.41,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": -3.3,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2026",
+"label": "Cash flow from operating activities",
+"period": "FY2026",
+"value": -16320000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 29668000,
+"unit": "USD"
+},
+{
+"name": "cash_2026",
+"label": "Cash and cash equivalents",
+"period": "FY2026",
+"value": 180771000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 153079000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2026",
+"label": "Total assets",
+"period": "FY2026",
+"value": 963555000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 1034303000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2026",
+"label": "Stockholders' equity",
+"period": "FY2026",
+"value": 797901000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 822332000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001392972-25-000019",
+"facts": [
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 330372000,
+"unit": "USD"
+},
+{
+"name": "revenue_2023",
+"label": "Revenue",
+"period": "FY2023",
+"value": 303708000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 217043000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2023",
+"label": "Gross profit",
+"period": "FY2023",
+"value": 188395000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": -19022000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2023",
+"label": "Operating income",
+"period": "FY2023",
+"value": -50602000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -20475000,
+"unit": "USD"
+},
+{
+"name": "net_income_2023",
+"label": "Net income",
+"period": "FY2023",
+"value": -56354000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -0.43,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2023",
+"label": "Diluted earnings per share",
+"period": "FY2023",
+"value": -1.22,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 27383000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2023",
+"label": "Cash flow from operating activities",
+"period": "FY2023",
+"value": 9877000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 161983000,
+"unit": "USD"
+},
+{
+"name": "cash_2023",
+"label": "Cash and cash equivalents",
+"period": "FY2023",
+"value": 168747000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 419902000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2023",
+"label": "Total assets",
+"period": "FY2023",
+"value": 421833000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": -68703000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2023",
+"label": "Stockholders' equity",
+"period": "FY2023",
+"value": -77873000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001558370-20-002795",
+"facts": [
+{
+"name": "revenue_2019",
+"label": "Revenue",
+"period": "FY2019",
+"value": 118166000,
+"unit": "USD"
+},
+{
+"name": "revenue_2018",
+"label": "Revenue",
+"period": "FY2018",
+"value": 83490000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2019",
+"label": "Gross profit",
+"period": "FY2019",
+"value": 56705000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2018",
+"label": "Gross profit",
+"period": "FY2018",
+"value": 36061000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2019",
+"label": "Operating income",
+"period": "FY2019",
+"value": -15618000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2018",
+"label": "Operating income",
+"period": "FY2018",
+"value": -20384000,
+"unit": "USD"
+},
+{
+"name": "net_income_2019",
+"label": "Net income",
+"period": "FY2019",
+"value": -26856000,
+"unit": "USD"
+},
+{
+"name": "net_income_2018",
+"label": "Net income",
+"period": "FY2018",
+"value": -21440000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2019",
+"label": "Cash flow from operating activities",
+"period": "FY2019",
+"value": -11851000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2018",
+"label": "Cash flow from operating activities",
+"period": "FY2018",
+"value": -17679000,
+"unit": "USD"
+},
+{
+"name": "cash_2019",
+"label": "Cash and cash equivalents",
+"period": "FY2019",
+"value": 21262000,
+"unit": "USD"
+},
+{
+"name": "cash_2018",
+"label": "Cash and cash equivalents",
+"period": "FY2018",
+"value": 8630000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2019",
+"label": "Total assets",
+"period": "FY2019",
+"value": 167202000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2018",
+"label": "Total assets",
+"period": "FY2018",
+"value": 137188000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2019",
+"label": "Stockholders' equity",
+"period": "FY2019",
+"value": 58776000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2018",
+"label": "Stockholders' equity",
+"period": "FY2018",
+"value": 62742000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001397187-26-000020",
+"facts": [
+{
+"name": "revenue_2026",
+"label": "Revenue",
+"period": "FY2026",
+"value": 11102600000,
+"unit": "USD"
+},
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 10588126000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2026",
+"label": "Gross profit",
+"period": "FY2026",
+"value": 6284132000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 6270811000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2026",
+"label": "Operating income",
+"period": "FY2026",
+"value": 2210615000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 2505697000,
+"unit": "USD"
+},
+{
+"name": "net_income_2026",
+"label": "Net income",
+"period": "FY2026",
+"value": 1579183000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 1814616000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2026",
+"label": "Diluted earnings per share",
+"period": "FY2026",
+"value": 13.26,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 14.64,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2026",
+"label": "Cash flow from operating activities",
+"period": "FY2026",
+"value": 1602477000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 2272713000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2026",
+"label": "Total assets",
+"period": "FY2026",
+"value": 8456743000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 7603292000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2026",
+"label": "Stockholders' equity",
+"period": "FY2026",
+"value": 4961840000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 4324047000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001401257-26-000015",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 791474000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 816425000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 219036000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 255033000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 30145000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": -86767000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": -9660000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -135326000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": -0.81,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -11,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 70402000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 92191000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 34661000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 44661000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 752455000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 815954000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 291143000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 319900000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001402829-26-000011",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 852260000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 796394000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 105614000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 91160000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 14611000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 11521000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 2488000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -1644000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 0.06,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -0.05,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 28066000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 12676000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 1588000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 28316000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 414652000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 417317000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001405495-26-000011",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 834015000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 868516000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 460853000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 439512000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 406644000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": 358614000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 11.8,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": 12.07,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 544450000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 271528000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 738960000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 527360000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 2064290000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 1835529000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 1101120000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 857215000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001408710-26-000028",
+"facts": [
+{
+"name": "revenue_2026",
+"label": "Revenue",
+"period": "FY2026",
+"value": 4641097000,
+"unit": "USD"
+},
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 3419327000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2026",
+"label": "Gross profit",
+"period": "FY2026",
+"value": 556511000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 413349000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2026",
+"label": "Operating income",
+"period": "FY2026",
+"value": 462887000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 324447000,
+"unit": "USD"
+},
+{
+"name": "net_income_2026",
+"label": "Net income",
+"period": "FY2026",
+"value": 473027000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 332527000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2026",
+"label": "Diluted earnings per share",
+"period": "FY2026",
+"value": 13.05,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 9.17,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2026",
+"label": "Cash flow from operating activities",
+"period": "FY2026",
+"value": 256725000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 328365000,
+"unit": "USD"
+},
+{
+"name": "cash_2026",
+"label": "Cash and cash equivalents",
+"period": "FY2026",
+"value": 346711000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 306425000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2026",
+"label": "Total assets",
+"period": "FY2026",
+"value": 3910961000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 2831432000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2026",
+"label": "Stockholders' equity",
+"period": "FY2026",
+"value": 2454256000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 1981812000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001193125-26-065627",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 3010000000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 3225000000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 1463000000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 1529000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 880000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 992000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 623000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": 731000000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 7.33,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": 8.31,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 836000000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 801000000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 1495000000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 781000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 6082000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 5336000000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 1867000000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 1651000000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001213900-21-034697",
+"facts": [
+{
+"name": "revenue_2021",
+"label": "Revenue",
+"period": "FY2021",
+"value": 133134633,
+"unit": "USD"
+},
+{
+"name": "revenue_2020",
+"label": "Revenue",
+"period": "FY2020",
+"value": 117327689,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2021",
+"label": "Gross profit",
+"period": "FY2021",
+"value": 29243809,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2020",
+"label": "Gross profit",
+"period": "FY2020",
+"value": 25526430,
+"unit": "USD"
+},
+{
+"name": "operating_income_2021",
+"label": "Operating income",
+"period": "FY2021",
+"value": -8837240,
+"unit": "USD"
+},
+{
+"name": "operating_income_2020",
+"label": "Operating income",
+"period": "FY2020",
+"value": -7003742,
+"unit": "USD"
+},
+{
+"name": "net_income_2021",
+"label": "Net income",
+"period": "FY2021",
+"value": -8119862,
+"unit": "USD"
+},
+{
+"name": "net_income_2020",
+"label": "Net income",
+"period": "FY2020",
+"value": -5813369,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2021",
+"label": "Diluted earnings per share",
+"period": "FY2021",
+"value": -0.2,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2020",
+"label": "Diluted earnings per share",
+"period": "FY2020",
+"value": -0.18,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2021",
+"label": "Cash flow from operating activities",
+"period": "FY2021",
+"value": -62292,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2020",
+"label": "Cash flow from operating activities",
+"period": "FY2020",
+"value": -6907945,
+"unit": "USD"
+},
+{
+"name": "cash_2021",
+"label": "Cash and cash equivalents",
+"period": "FY2021",
+"value": 22045628,
+"unit": "USD"
+},
+{
+"name": "cash_2020",
+"label": "Cash and cash equivalents",
+"period": "FY2020",
+"value": 16176318,
+"unit": "USD"
+},
+{
+"name": "total_assets_2021",
+"label": "Total assets",
+"period": "FY2021",
+"value": 106310631,
+"unit": "USD"
+},
+{
+"name": "total_assets_2020",
+"label": "Total assets",
+"period": "FY2020",
+"value": 99516233,
+"unit": "USD"
+},
+{
+"name": "total_equity_2021",
+"label": "Stockholders' equity",
+"period": "FY2021",
+"value": 25742705,
+"unit": "USD"
+},
+{
+"name": "total_equity_2020",
+"label": "Stockholders' equity",
+"period": "FY2020",
+"value": 20590934,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001628280-17-002057",
+"facts": [
+{
+"name": "revenue_2016",
+"label": "Revenue",
+"period": "FY2016",
+"value": 354201000,
+"unit": "USD"
+},
+{
+"name": "revenue_2015",
+"label": "Revenue",
+"period": "FY2015",
+"value": 255416000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2016",
+"label": "Gross profit",
+"period": "FY2016",
+"value": 250674000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2015",
+"label": "Gross profit",
+"period": "FY2015",
+"value": 181041000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2016",
+"label": "Operating income",
+"period": "FY2016",
+"value": 13224000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2015",
+"label": "Operating income",
+"period": "FY2015",
+"value": 3694000,
+"unit": "USD"
+},
+{
+"name": "net_income_2016",
+"label": "Net income",
+"period": "FY2016",
+"value": 694000,
+"unit": "USD"
+},
+{
+"name": "net_income_2015",
+"label": "Net income",
+"period": "FY2015",
+"value": 41802000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2016",
+"label": "Diluted earnings per share",
+"period": "FY2016",
+"value": 0.02,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2015",
+"label": "Diluted earnings per share",
+"period": "FY2015",
+"value": 1.02,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2016",
+"label": "Cash flow from operating activities",
+"period": "FY2016",
+"value": 16373000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2015",
+"label": "Cash flow from operating activities",
+"period": "FY2015",
+"value": 7743000,
+"unit": "USD"
+},
+{
+"name": "cash_2016",
+"label": "Cash and cash equivalents",
+"period": "FY2016",
+"value": 54815000,
+"unit": "USD"
+},
+{
+"name": "cash_2015",
+"label": "Cash and cash equivalents",
+"period": "FY2015",
+"value": 35710000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2016",
+"label": "Total assets",
+"period": "FY2016",
+"value": 214345000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2015",
+"label": "Total assets",
+"period": "FY2015",
+"value": 178827000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2016",
+"label": "Stockholders' equity",
+"period": "FY2016",
+"value": 137727000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2015",
+"label": "Stockholders' equity",
+"period": "FY2015",
+"value": 124302000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001193125-26-064008",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 1412386000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 1431468000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 257804000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 292759000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 175364000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": 214064000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 0.74,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": 0.89,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 370222000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 405350000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 8515000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 10253000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 4902178000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 4969920000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 3148595000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 3265859000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001421182-22-000006",
+"facts": [
+{
+"name": "revenue_2021",
+"label": "Revenue",
+"period": "FY2021",
+"value": 1278000000,
+"unit": "USD"
+},
+{
+"name": "revenue_2020",
+"label": "Revenue",
+"period": "FY2020",
+"value": 1359000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2021",
+"label": "Operating income",
+"period": "FY2021",
+"value": -29000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2020",
+"label": "Operating income",
+"period": "FY2020",
+"value": -128000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2021",
+"label": "Net income",
+"period": "FY2021",
+"value": -3000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2020",
+"label": "Net income",
+"period": "FY2020",
+"value": -101000000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2021",
+"label": "Diluted earnings per share",
+"period": "FY2021",
+"value": -0.09,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2020",
+"label": "Diluted earnings per share",
+"period": "FY2020",
+"value": -2.95,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2021",
+"label": "Cash flow from operating activities",
+"period": "FY2021",
+"value": 180000000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2020",
+"label": "Cash flow from operating activities",
+"period": "FY2020",
+"value": -62000000,
+"unit": "USD"
+},
+{
+"name": "cash_2021",
+"label": "Cash and cash equivalents",
+"period": "FY2021",
+"value": 172000000,
+"unit": "USD"
+},
+{
+"name": "cash_2020",
+"label": "Cash and cash equivalents",
+"period": "FY2020",
+"value": 137000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2021",
+"label": "Total assets",
+"period": "FY2021",
+"value": 1055000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2020",
+"label": "Total assets",
+"period": "FY2020",
+"value": 1245000000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2021",
+"label": "Stockholders' equity",
+"period": "FY2021",
+"value": 699000000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2020",
+"label": "Stockholders' equity",
+"period": "FY2020",
+"value": 684000000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001423774-24-000079",
+"facts": [
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 431661000,
+"unit": "USD"
+},
+{
+"name": "revenue_2023",
+"label": "Revenue",
+"period": "FY2023",
+"value": 396087000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 284687000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2023",
+"label": "Gross profit",
+"period": "FY2023",
+"value": 242858000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": -64407000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2023",
+"label": "Operating income",
+"period": "FY2023",
+"value": -187455000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -68193000,
+"unit": "USD"
+},
+{
+"name": "net_income_2023",
+"label": "Net income",
+"period": "FY2023",
+"value": -197970000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -0.49,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2023",
+"label": "Diluted earnings per share",
+"period": "FY2023",
+"value": -1.51,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": -18767000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2023",
+"label": "Cash flow from operating activities",
+"period": "FY2023",
+"value": -20644000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 256065000,
+"unit": "USD"
+},
+{
+"name": "cash_2023",
+"label": "Cash and cash equivalents",
+"period": "FY2023",
+"value": 203239000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 823836000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2023",
+"label": "Total assets",
+"period": "FY2023",
+"value": 668598000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 133687000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2023",
+"label": "Stockholders' equity",
+"period": "FY2023",
+"value": 97160000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001425450-26-000013",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 236348000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 204727000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 172661000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 148598000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": -39238000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": -35010000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": -39648000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -37822000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": -1.69,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -1.64,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": -4851000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": -27048000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 19556000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 43820000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 508630000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 473209000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 346596000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 354566000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001430259-19-000007",
+"facts": [
+{
+"name": "revenue_2018",
+"label": "Revenue",
+"period": "FY2018",
+"value": 613887000,
+"unit": "USD"
+},
+{
+"name": "revenue_2017",
+"label": "Revenue",
+"period": "FY2017",
+"value": 629132000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2018",
+"label": "Operating income",
+"period": "FY2018",
+"value": 88379000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2017",
+"label": "Operating income",
+"period": "FY2017",
+"value": 48633000,
+"unit": "USD"
+},
+{
+"name": "net_income_2018",
+"label": "Net income",
+"period": "FY2018",
+"value": 8056000,
+"unit": "USD"
+},
+{
+"name": "net_income_2017",
+"label": "Net income",
+"period": "FY2017",
+"value": 4928000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2018",
+"label": "Cash flow from operating activities",
+"period": "FY2018",
+"value": 82856000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2017",
+"label": "Cash flow from operating activities",
+"period": "FY2017",
+"value": 120002000,
+"unit": "USD"
+},
+{
+"name": "cash_2018",
+"label": "Cash and cash equivalents",
+"period": "FY2018",
+"value": 66593000,
+"unit": "USD"
+},
+{
+"name": "cash_2017",
+"label": "Cash and cash equivalents",
+"period": "FY2017",
+"value": 47994000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2018",
+"label": "Total assets",
+"period": "FY2018",
+"value": 2280144000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2017",
+"label": "Total assets",
+"period": "FY2017",
+"value": 2459921000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2018",
+"label": "Stockholders' equity",
+"period": "FY2018",
+"value": 703611000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2017",
+"label": "Stockholders' equity",
+"period": "FY2017",
+"value": 753451000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001628280-26-016084",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 1117324000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 900219000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 352047000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 309568000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 64813000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 44627000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 151308000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -41704000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 10.78,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -3.14,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 73103000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 62258000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 81073000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 106594000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 855692000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 767674000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 286797000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 108821000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001104659-26-027133",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 116932000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 129345000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 48407000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 63610000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 41809000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": 61642000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 1.74,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": 2.48,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 37152000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 35993000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 8478000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 1149000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 580337000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 534194000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 528614000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 493956000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001437578-26-000006",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 2933607000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 2686013000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 697187000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 619606000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 314665000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 246619000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 193116000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": 140191000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 3.36,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": 2.4,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 350726000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 337462000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 140091000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 110327000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 3889603000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 3850319000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 1339291000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 1278396000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001437749-25-007707",
+"facts": [
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 3011000000,
+"unit": "USD"
+},
+{
+"name": "revenue_2023",
+"label": "Revenue",
+"period": "FY2023",
+"value": 3266000000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 620000000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2023",
+"label": "Gross profit",
+"period": "FY2023",
+"value": 670000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 135000000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2023",
+"label": "Operating income",
+"period": "FY2023",
+"value": 188000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": 55000000,
+"unit": "USD"
+},
+{
+"name": "net_income_2023",
+"label": "Net income",
+"period": "FY2023",
+"value": 114000000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": 0.3,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2023",
+"label": "Diluted earnings per share",
+"period": "FY2023",
+"value": 1.05,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 276000000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2023",
+"label": "Cash flow from operating activities",
+"period": "FY2023",
+"value": 181000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 1624000000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2023",
+"label": "Total assets",
+"period": "FY2023",
+"value": 1886000000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 516000000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2023",
+"label": "Stockholders' equity",
+"period": "FY2023",
+"value": 488000000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001441683-26-000013",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 726937000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 617022000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 527338000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 448782000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 609000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": -60853000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 1233000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -92262000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 0.02,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -1.26,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 62874000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 6878000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 135810000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 118552000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 691395000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 621039000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": -46993000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": -32640000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001444380-25-000024",
+"facts": [
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 408518000,
+"unit": "USD"
+},
+{
+"name": "revenue_2023",
+"label": "Revenue",
+"period": "FY2023",
+"value": 425174000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 269528000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2023",
+"label": "Gross profit",
+"period": "FY2023",
+"value": 290060000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": -126229000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2023",
+"label": "Operating income",
+"period": "FY2023",
+"value": -99308000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -113439000,
+"unit": "USD"
+},
+{
+"name": "net_income_2023",
+"label": "Net income",
+"period": "FY2023",
+"value": -92213000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -3.06,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2023",
+"label": "Diluted earnings per share",
+"period": "FY2023",
+"value": -2.56,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": -19439000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2023",
+"label": "Cash flow from operating activities",
+"period": "FY2023",
+"value": -58829000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 94539000,
+"unit": "USD"
+},
+{
+"name": "cash_2023",
+"label": "Cash and cash equivalents",
+"period": "FY2023",
+"value": 104217000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 553841000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2023",
+"label": "Total assets",
+"period": "FY2023",
+"value": 635713000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 231008000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2023",
+"label": "Stockholders' equity",
+"period": "FY2023",
+"value": 293145000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001829126-26-003530",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 104418809,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 89811240,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 37746151,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 10219204,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": -63827927,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": -21995293,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": -110236938,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -26350925,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": -318.01,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -151.32,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": -15780294,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 1810827,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 265019,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 651022,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 113492931,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 241040684,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 41312933,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 119237928,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001193125-26-124194",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 918457000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 889991000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": -110599000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": -72190000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": -179372000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": -134768000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": -340802000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": -240707000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": -7.02,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": -5.07,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": -126412000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 12498000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 13899000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 143300000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 342438000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 692464000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": -679471000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": -373236000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001463101-26-000013",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 1472985000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 1330383000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2025",
+"label": "Gross profit",
+"period": "FY2025",
+"value": 687004000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2024",
+"label": "Gross profit",
+"period": "FY2024",
+"value": 629138000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 157526000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 77292000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 172133000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": 102658000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 1.29,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": 0.75,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 136540000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 513693000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 474318000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 369110000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 3509792000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 3249676000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 1087023000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 833016000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001466593-26-000008",
+"facts": [
+{
+"name": "revenue_2025",
+"label": "Revenue",
+"period": "FY2025",
+"value": 1304058000,
+"unit": "USD"
+},
+{
+"name": "revenue_2024",
+"label": "Revenue",
+"period": "FY2024",
+"value": 1330548000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2025",
+"label": "Operating income",
+"period": "FY2025",
+"value": 345682000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2024",
+"label": "Operating income",
+"period": "FY2024",
+"value": 380250000,
+"unit": "USD"
+},
+{
+"name": "net_income_2025",
+"label": "Net income",
+"period": "FY2025",
+"value": 275893000,
+"unit": "USD"
+},
+{
+"name": "net_income_2024",
+"label": "Net income",
+"period": "FY2024",
+"value": 301662000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2025",
+"label": "Diluted earnings per share",
+"period": "FY2025",
+"value": 6.55,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2024",
+"label": "Diluted earnings per share",
+"period": "FY2024",
+"value": 7.17,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2025",
+"label": "Cash flow from operating activities",
+"period": "FY2025",
+"value": 385985000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2024",
+"label": "Cash flow from operating activities",
+"period": "FY2024",
+"value": 452731000,
+"unit": "USD"
+},
+{
+"name": "cash_2025",
+"label": "Cash and cash equivalents",
+"period": "FY2025",
+"value": 386193000,
+"unit": "USD"
+},
+{
+"name": "cash_2024",
+"label": "Cash and cash equivalents",
+"period": "FY2024",
+"value": 294651000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2025",
+"label": "Total assets",
+"period": "FY2025",
+"value": 3964279000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2024",
+"label": "Total assets",
+"period": "FY2024",
+"value": 3652082000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2025",
+"label": "Stockholders' equity",
+"period": "FY2025",
+"value": 1861760000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2024",
+"label": "Stockholders' equity",
+"period": "FY2024",
+"value": 1668499000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001469372-20-000014",
+"facts": [
+{
+"name": "revenue_2020",
+"label": "Revenue",
+"period": "FY2020",
+"value": 685797000,
+"unit": "USD"
+},
+{
+"name": "revenue_2019",
+"label": "Revenue",
+"period": "FY2019",
+"value": 720845000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2020",
+"label": "Operating income",
+"period": "FY2020",
+"value": 294968000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2019",
+"label": "Operating income",
+"period": "FY2019",
+"value": 309899000,
+"unit": "USD"
+},
+{
+"name": "net_income_2020",
+"label": "Net income",
+"period": "FY2020",
+"value": 185221000,
+"unit": "USD"
+},
+{
+"name": "net_income_2019",
+"label": "Net income",
+"period": "FY2019",
+"value": 186182000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2020",
+"label": "Diluted earnings per share",
+"period": "FY2020",
+"value": 2.92,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2019",
+"label": "Diluted earnings per share",
+"period": "FY2019",
+"value": 2.46,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2020",
+"label": "Cash flow from operating activities",
+"period": "FY2020",
+"value": 210032000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2019",
+"label": "Cash flow from operating activities",
+"period": "FY2019",
+"value": 205959000,
+"unit": "USD"
+},
+{
+"name": "cash_2020",
+"label": "Cash and cash equivalents",
+"period": "FY2020",
+"value": 196837000,
+"unit": "USD"
+},
+{
+"name": "cash_2019",
+"label": "Cash and cash equivalents",
+"period": "FY2019",
+"value": 226423000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2020",
+"label": "Total assets",
+"period": "FY2020",
+"value": 850803000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2019",
+"label": "Total assets",
+"period": "FY2019",
+"value": 866899000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2020",
+"label": "Stockholders' equity",
+"period": "FY2020",
+"value": -552849000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2019",
+"label": "Stockholders' equity",
+"period": "FY2019",
+"value": -458768000,
+"unit": "USD"
+}
+]
+},
+{
+"id": "0001474439-20-000029",
+"facts": [
+{
+"name": "revenue_2020",
+"label": "Revenue",
+"period": "FY2020",
+"value": 240351000,
+"unit": "USD"
+},
+{
+"name": "revenue_2019",
+"label": "Revenue",
+"period": "FY2019",
+"value": 196655000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2020",
+"label": "Gross profit",
+"period": "FY2020",
+"value": 113920000,
+"unit": "USD"
+},
+{
+"name": "gross_profit_2019",
+"label": "Gross profit",
+"period": "FY2019",
+"value": 83506000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2020",
+"label": "Operating income",
+"period": "FY2020",
+"value": 562000,
+"unit": "USD"
+},
+{
+"name": "operating_income_2019",
+"label": "Operating income",
+"period": "FY2019",
+"value": -27192000,
+"unit": "USD"
+},
+{
+"name": "net_income_2020",
+"label": "Net income",
+"period": "FY2020",
+"value": -930000,
+"unit": "USD"
+},
+{
+"name": "net_income_2019",
+"label": "Net income",
+"period": "FY2019",
+"value": -32488000,
+"unit": "USD"
+},
+{
+"name": "diluted_eps_2020",
+"label": "Diluted earnings per share",
+"period": "FY2020",
+"value": -0.02,
+"unit": "USD/shares"
+},
+{
+"name": "diluted_eps_2019",
+"label": "Diluted earnings per share",
+"period": "FY2019",
+"value": -0.71,
+"unit": "USD/shares"
+},
+{
+"name": "operating_cash_flow_2020",
+"label": "Cash flow from operating activities",
+"period": "FY2020",
+"value": 27271000,
+"unit": "USD"
+},
+{
+"name": "operating_cash_flow_2019",
+"label": "Cash flow from operating activities",
+"period": "FY2019",
+"value": 10897000,
+"unit": "USD"
+},
+{
+"name": "cash_2020",
+"label": "Cash and cash equivalents",
+"period": "FY2020",
+"value": 20518000,
+"unit": "USD"
+},
+{
+"name": "cash_2019",
+"label": "Cash and cash equivalents",
+"period": "FY2019",
+"value": 27275000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2020",
+"label": "Total assets",
+"period": "FY2020",
+"value": 293751000,
+"unit": "USD"
+},
+{
+"name": "total_assets_2019",
+"label": "Total assets",
+"period": "FY2019",
+"value": 297015000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2020",
+"label": "Stockholders' equity",
+"period": "FY2020",
+"value": 96970000,
+"unit": "USD"
+},
+{
+"name": "total_equity_2019",
+"label": "Stockholders' equity",
+"period": "FY2019",
+"value": 90640000,
+"unit": "USD"
+}
+]
+}
+]
